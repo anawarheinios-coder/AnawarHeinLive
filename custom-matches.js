@@ -165,20 +165,21 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-11-28T15:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/leeds-coventry.m3u8",
+          "url": "https://live05.wecile.app/live/08552895.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/leeds-coventry.m3u8",
+      "url": "https://live05.wecile.app/live/08552895.m3u8",
       "kind": "video"
     },
     {
@@ -190,20 +191,26 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-11-28T15:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/man-united-brentford.m3u8",
+          "url": "https://live05.wecile.app/live/33982309.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "HD-2",
+          "url": "https://live05.wecile.app/live/02456966.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/man-united-brentford.m3u8",
+      "url": "https://live05.wecile.app/live/33982309.m3u8",
       "kind": "video"
     },
     {
@@ -215,20 +222,21 @@ window.ANAWAR_CONTENT = {
       "league": "LaLiga",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/84.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-11-28T15:15:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/malaga-athletic.m3u8",
+          "url": "https://live05.wecile.app/live/07808742.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/malaga-athletic.m3u8",
+      "url": "https://live05.wecile.app/live/07808742.m3u8",
       "kind": "video"
     },
     {
