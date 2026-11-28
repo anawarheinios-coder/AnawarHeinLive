@@ -403,20 +403,21 @@ window.ANAWAR_CONTENT = {
       "league": "Ligue 1",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-11-28T19:45:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/le-havre-strasbourg.m3u8",
+          "url": "https://pull.niues.live/live/stream-321443_lhd.m3u8?auth_key=1795898828-0-0-916f103ef974fbb20dce044f18eb95ee",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/le-havre-strasbourg.m3u8",
+      "url": "https://pull.niues.live/live/stream-321443_lhd.m3u8?auth_key=1795898828-0-0-916f103ef974fbb20dce044f18eb95ee",
       "kind": "video"
     },
     {
