@@ -189,20 +189,21 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-02T20:15:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/bournemouth-brighton.m3u8",
+          "url": "https://live05.wecile.app/live/87547578.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/bournemouth-brighton.m3u8",
+      "url": "https://live05.wecile.app/live/87547578.m3u8",
       "kind": "video"
     },
     {
@@ -214,20 +215,21 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-02T20:15:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/aston-villa-everton.m3u8",
+          "url": "https://live05.wecile.app/live/88508431.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/aston-villa-everton.m3u8",
+      "url": "https://live05.wecile.app/live/88508431.m3u8",
       "kind": "video"
     },
     {
