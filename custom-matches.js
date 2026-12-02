@@ -253,6 +253,11 @@ window.ANAWAR_CONTENT = {
           "label": "HD",
           "url": "https://live05.wecile.app/live/78905744.m3u8",
           "kind": "video"
+        },
+        {
+          "label": "VIP",
+          "url": "https://play.aarray.cn/rrty/hd-zh-1-4558555_gqzm.m3u8?auth_key=1796245949-0-0-18d6f2c285075a6566c5581e6e7a7f55",
+          "kind": "video"
         }
       ],
       "url": "https://live05.wecile.app/live/78905744.m3u8",
@@ -279,6 +284,11 @@ window.ANAWAR_CONTENT = {
           "label": "HD",
           "url": "https://live05.wecile.app/live/33982309.m3u8",
           "kind": "video"
+        },
+        {
+          "label": "VIP",
+          "url": "https://play.aarray.cn/rrty/hd-zh-1-4558571_gqzm.m3u8?auth_key=1796246029-0-0-fec73e896877893ac1a5e4feab8d12e6",
+          "kind": "video"
         }
       ],
       "url": "https://live05.wecile.app/live/33982309.m3u8",
@@ -303,11 +313,11 @@ window.ANAWAR_CONTENT = {
       "streams": [
         {
           "label": "HD",
-          "url": "https://live05.wecile.app/live/02456966.m3u8",
+          "url": "https://play.aarray.cn/rrty/hd-zh-1-4565599_gqzm.m3u8?auth_key=1796247002-0-0-9781e154e77645ec81a57083428c1380",
           "kind": "video"
         }
       ],
-      "url": "https://live05.wecile.app/live/02456966.m3u8",
+      "url": "https://play.aarray.cn/rrty/hd-zh-1-4565599_gqzm.m3u8?auth_key=1796247002-0-0-9781e154e77645ec81a57083428c1380",
       "kind": "video"
     },
     {
