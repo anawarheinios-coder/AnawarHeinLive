@@ -393,20 +393,21 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-05T17:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/nottingham-forest-brighton.m3u8",
+          "url": "https://live05.wecile.app/live/16226575.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/nottingham-forest-brighton.m3u8",
+      "url": "https://live05.wecile.app/live/16226575.m3u8",
       "kind": "video"
     },
     {
@@ -418,20 +419,21 @@ window.ANAWAR_CONTENT = {
       "league": "Bundesliga",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-05T17:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/frankfurt-bremen.m3u8",
+          "url": "https://live05.wecile.app/live/78905744.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/frankfurt-bremen.m3u8",
+      "url": "https://live05.wecile.app/live/78905744.m3u8",
       "kind": "video"
     },
     {
@@ -443,20 +445,21 @@ window.ANAWAR_CONTENT = {
       "league": "LaLiga",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
       "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50123.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-05T17:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/villarreal-real-sociedad.m3u8",
+          "url": "https://live05.wecile.app/live/14707124.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/villarreal-real-sociedad.m3u8",
+      "url": "https://live05.wecile.app/live/14707124.m3u8",
       "kind": "video"
     },
     {
