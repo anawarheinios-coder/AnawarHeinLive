@@ -98,20 +98,21 @@ window.ANAWAR_CONTENT = {
       "league": "Bundesliga",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-05T14:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/augsburg-koln.m3u8",
+          "url": "https://pull.niues.live/live/stream-321443_lhd.m3u8?auth_key=1796484123-0-0-df2aaa85c1b10fb2d85339f128344a62",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/augsburg-koln.m3u8",
+      "url": "https://pull.niues.live/live/stream-321443_lhd.m3u8?auth_key=1796484123-0-0-df2aaa85c1b10fb2d85339f128344a62",
       "kind": "video"
     },
     {
@@ -123,20 +124,21 @@ window.ANAWAR_CONTENT = {
       "league": "Bundesliga",
       "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50109.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-05T14:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/leverkusen-gladbach.m3u8",
+          "url": "https://live05.wecile.app/live/41943555.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/leverkusen-gladbach.m3u8",
+      "url": "https://live05.wecile.app/live/41943555.m3u8",
       "kind": "video"
     },
     {
@@ -148,20 +150,21 @@ window.ANAWAR_CONTENT = {
       "league": "Bundesliga",
       "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/59880.png",
       "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/2600431.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-05T14:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/freiburg-hoffenheim.m3u8",
+          "url": "https://live05.wecile.app/live/87547578.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/freiburg-hoffenheim.m3u8",
+      "url": "https://live05.wecile.app/live/87547578.m3u8",
       "kind": "video"
     },
     {
@@ -173,20 +176,21 @@ window.ANAWAR_CONTENT = {
       "league": "Bundesliga",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-05T14:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/leipzig-mainz.m3u8",
+          "url": "https://live05.wecile.app/live/33860426.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/leipzig-mainz.m3u8",
+      "url": "https://live05.wecile.app/live/33860426.m3u8",
       "kind": "video"
     },
     {
@@ -198,20 +202,21 @@ window.ANAWAR_CONTENT = {
       "league": "Bundesliga",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-05T14:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/union-berlin-hamburg.m3u8",
+          "url": "https://live05.wecile.app/live/14707124.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/union-berlin-hamburg.m3u8",
+      "url": "https://live05.wecile.app/live/14707124.m3u8",
       "kind": "video"
     },
     {
