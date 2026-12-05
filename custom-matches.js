@@ -323,6 +323,11 @@ window.ANAWAR_CONTENT = {
           "label": "HD-2",
           "url": "https://live05.wecile.app/live/33982309.m3u8",
           "kind": "video"
+        },
+        {
+          "label": "HD-3",
+          "url": "https://live05.wecile.app/live/02456966.m3u8?_t=1796488305157",
+          "kind": "video"
         }
       ],
       "url": "https://live05.wecile.app/live/33982309.m3u8",
@@ -354,31 +359,6 @@ window.ANAWAR_CONTENT = {
       "kind": "video"
     },
     {
-      "id": "europe-20261205-14",
-      "category": "football",
-      "title": "Lille vs Auxerre",
-      "home": "Lille",
-      "away": "Auxerre",
-      "league": "Ligue 1",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
-      "timeZone": "Asia/Yangon",
-      "startAt": "2026-12-05T16:15:00.000Z",
-      "endAt": "",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://example.com/lille-auxerre.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://example.com/lille-auxerre.m3u8",
-      "kind": "video"
-    },
-    {
       "id": "europe-20261205-15",
       "category": "football",
       "title": "Frosinone vs Inter Milan",
@@ -387,20 +367,21 @@ window.ANAWAR_CONTENT = {
       "league": "Serie A",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-05T17:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/frosinone-inter.m3u8",
+          "url": "https://live05.wecile.app/live/41943555.m3u8?_t=1796488415578",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/frosinone-inter.m3u8",
+      "url": "https://live05.wecile.app/live/41943555.m3u8?_t=1796488415578",
       "kind": "video"
     },
     {
@@ -501,31 +482,6 @@ window.ANAWAR_CONTENT = {
         }
       ],
       "url": "https://example.com/napoli-lecce.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "europe-20261206-20",
-      "category": "football",
-      "title": "Lens vs Le Havre",
-      "home": "Lens",
-      "away": "Le Havre",
-      "league": "Ligue 1",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
-      "timeZone": "Asia/Yangon",
-      "startAt": "2026-12-05T19:45:00.000Z",
-      "endAt": "",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://example.com/lens-le-havre.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://example.com/lens-le-havre.m3u8",
       "kind": "video"
     },
     {
