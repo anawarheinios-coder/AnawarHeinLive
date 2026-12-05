@@ -2,278 +2,16 @@
 window.ANAWAR_CONTENT = {
   "items": [
     {
-      "id": "europe-20261202-01",
+      "id": "europe-20261205-01",
       "category": "football",
-      "title": "Coventry City vs Ipswich Town",
-      "home": "Coventry City",
-      "away": "Ipswich Town",
-      "league": "Premier League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-      "timeZone": "Asia/Yangon",
-      "startAt": "2026-12-01T20:00:00.000Z",
-      "endAt": "",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://example.com/coventry-ipswich.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://example.com/coventry-ipswich.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "europe-20261203-01",
-      "category": "football",
-      "title": "Real Sociedad vs Real Madrid",
-      "home": "Real Sociedad",
-      "away": "Real Madrid",
-      "league": "LaLiga",
-      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50123.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-      "timeZone": "Asia/Yangon",
-      "startAt": "2026-12-02T18:00:00.000Z",
-      "endAt": "",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://example.com/real-sociedad-real-madrid.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://example.com/real-sociedad-real-madrid.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "dfb-20261203-01",
-      "category": "football",
-      "title": "Bayer Leverkusen vs RB Leipzig",
-      "home": "Bayer Leverkusen",
-      "away": "RB Leipzig",
-      "league": "DFB-Pokal",
-      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50109.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-      "timeZone": "Asia/Yangon",
-      "startAt": "2026-12-02T18:00:00.000Z",
-      "endAt": "",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://example.com/leverkusen-leipzig.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://example.com/leverkusen-leipzig.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "europe-20261203-02",
-      "category": "football",
-      "title": "Chelsea vs Crystal Palace",
+      "title": "Chelsea vs Liverpool",
       "home": "Chelsea",
-      "away": "Crystal Palace",
+      "away": "Liverpool",
       "league": "Premier League",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
       "poster": "",
-      "startAt": "2026-12-02T19:30:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/16226575.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/16226575.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "europe-20261203-03",
-      "category": "football",
-      "title": "Hull City vs Nottingham Forest",
-      "home": "Hull City",
-      "away": "Nottingham Forest",
-      "league": "Premier League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-      "poster": "",
-      "startAt": "2026-12-02T19:30:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/97885009.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/97885009.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "europe-20261203-04",
-      "category": "football",
-      "title": "Liverpool vs Sunderland",
-      "home": "Liverpool",
-      "away": "Sunderland",
-      "league": "Premier League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-      "poster": "",
-      "startAt": "2026-12-02T19:30:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/14707124.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/14707124.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "europe-20261203-05",
-      "category": "football",
-      "title": "Manchester City vs Leeds United",
-      "home": "Manchester City",
-      "away": "Leeds United",
-      "league": "Premier League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-      "poster": "",
-      "startAt": "2026-12-02T19:30:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/18812304.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/18812304.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "europe-20261203-06",
-      "category": "football",
-      "title": "Bournemouth vs Brighton",
-      "home": "Bournemouth",
-      "away": "Brighton",
-      "league": "Premier League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-      "poster": "",
-      "startAt": "2026-12-02T20:15:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/87547578.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/87547578.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "europe-20261203-07",
-      "category": "football",
-      "title": "Aston Villa vs Everton",
-      "home": "Aston Villa",
-      "away": "Everton",
-      "league": "Premier League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-      "poster": "",
-      "startAt": "2026-12-02T20:15:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/88508431.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/88508431.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "europe-20261203-08",
-      "category": "football",
-      "title": "Brentford vs Arsenal",
-      "home": "Brentford",
-      "away": "Arsenal",
-      "league": "Premier League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-      "poster": "",
-      "startAt": "2026-12-02T20:15:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/78905744.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "VIP",
-          "url": "https://play.aarray.cn/rrty/hd-zh-1-4558555_gqzm.m3u8?auth_key=1796245949-0-0-18d6f2c285075a6566c5581e6e7a7f55",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/78905744.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "europe-20261203-09",
-      "category": "football",
-      "title": "Newcastle United vs Manchester United",
-      "home": "Newcastle United",
-      "away": "Manchester United",
-      "league": "Premier League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-      "poster": "",
-      "startAt": "2026-12-02T20:15:00.000Z",
+      "startAt": "2026-12-05T12:30:00.000Z",
       "endAt": "",
       "timeZone": "Asia/Yangon",
       "statusMode": "auto",
@@ -286,8 +24,13 @@ window.ANAWAR_CONTENT = {
           "kind": "video"
         },
         {
-          "label": "VIP",
-          "url": "https://play.aarray.cn/rrty/hd-zh-1-4558571_gqzm.m3u8?auth_key=1796246029-0-0-fec73e896877893ac1a5e4feab8d12e6",
+          "label": "HD-2",
+          "url": "https://live05.wecile.app/live/90865415.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "HD-3",
+          "url": "https://live05.wecile.app/live/08552895.m3u8",
           "kind": "video"
         }
       ],
@@ -295,68 +38,591 @@ window.ANAWAR_CONTENT = {
       "kind": "video"
     },
     {
-      "id": "europe-20261203-10",
+      "id": "europe-20261205-02",
       "category": "football",
-      "title": "Barcelona vs Atlético de Madrid",
+      "title": "Racing Santander vs Deportivo La Coruña",
+      "home": "Racing Santander",
+      "away": "Deportivo La Coruña",
+      "league": "LaLiga",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-05T13:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/racing-deportivo.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/racing-deportivo.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "europe-20261205-03",
+      "category": "football",
+      "title": "Monza vs Como",
+      "home": "Monza",
+      "away": "Como",
+      "league": "Serie A",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-05T14:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/monza-como.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/monza-como.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "europe-20261205-04",
+      "category": "football",
+      "title": "Augsburg vs FC Köln",
+      "home": "Augsburg",
+      "away": "FC Köln",
+      "league": "Bundesliga",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-05T14:30:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/augsburg-koln.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/augsburg-koln.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "europe-20261205-05",
+      "category": "football",
+      "title": "Bayer Leverkusen vs Borussia Mönchengladbach",
+      "home": "Bayer Leverkusen",
+      "away": "Borussia Mönchengladbach",
+      "league": "Bundesliga",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50109.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-05T14:30:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/leverkusen-gladbach.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/leverkusen-gladbach.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "europe-20261205-06",
+      "category": "football",
+      "title": "Freiburg vs Hoffenheim",
+      "home": "Freiburg",
+      "away": "Hoffenheim",
+      "league": "Bundesliga",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/59880.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/2600431.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-05T14:30:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/freiburg-hoffenheim.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/freiburg-hoffenheim.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "europe-20261205-07",
+      "category": "football",
+      "title": "RB Leipzig vs Mainz 05",
+      "home": "RB Leipzig",
+      "away": "Mainz 05",
+      "league": "Bundesliga",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-05T14:30:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/leipzig-mainz.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/leipzig-mainz.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "europe-20261205-08",
+      "category": "football",
+      "title": "Union Berlin vs Hamburger SV",
+      "home": "Union Berlin",
+      "away": "Hamburger SV",
+      "league": "Bundesliga",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-05T14:30:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/union-berlin-hamburg.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/union-berlin-hamburg.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "europe-20261205-09",
+      "category": "football",
+      "title": "Bournemouth vs Hull City",
+      "home": "Bournemouth",
+      "away": "Hull City",
+      "league": "Premier League",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-05T15:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/bournemouth-hull.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/bournemouth-hull.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "europe-20261205-10",
+      "category": "football",
+      "title": "Aston Villa vs Crystal Palace",
+      "home": "Aston Villa",
+      "away": "Crystal Palace",
+      "league": "Premier League",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-05T15:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/aston-villa-crystal-palace.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/aston-villa-crystal-palace.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "europe-20261205-11",
+      "category": "football",
+      "title": "Leeds United vs Ipswich Town",
+      "home": "Leeds United",
+      "away": "Ipswich Town",
+      "league": "Premier League",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-05T15:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/leeds-ipswich.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/leeds-ipswich.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "europe-20261205-12",
+      "category": "football",
+      "title": "Manchester United vs Coventry City",
+      "home": "Manchester United",
+      "away": "Coventry City",
+      "league": "Premier League",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-05T15:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/man-united-coventry.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/man-united-coventry.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "europe-20261205-13",
+      "category": "football",
+      "title": "Rayo Vallecano vs Levante",
+      "home": "Rayo Vallecano",
+      "away": "Levante",
+      "league": "LaLiga",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-05T15:15:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/rayo-levante.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/rayo-levante.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "europe-20261205-14",
+      "category": "football",
+      "title": "Lille vs Auxerre",
+      "home": "Lille",
+      "away": "Auxerre",
+      "league": "Ligue 1",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-05T16:15:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/lille-auxerre.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/lille-auxerre.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "europe-20261205-15",
+      "category": "football",
+      "title": "Frosinone vs Inter Milan",
+      "home": "Frosinone",
+      "away": "Inter Milan",
+      "league": "Serie A",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-05T17:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/frosinone-inter.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/frosinone-inter.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "europe-20261206-16",
+      "category": "football",
+      "title": "Nottingham Forest vs Brighton",
+      "home": "Nottingham Forest",
+      "away": "Brighton",
+      "league": "Premier League",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-05T17:30:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/nottingham-forest-brighton.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/nottingham-forest-brighton.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "europe-20261206-17",
+      "category": "football",
+      "title": "Eintracht Frankfurt vs Werder Bremen",
+      "home": "Eintracht Frankfurt",
+      "away": "Werder Bremen",
+      "league": "Bundesliga",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-05T17:30:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/frankfurt-bremen.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/frankfurt-bremen.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "europe-20261206-18",
+      "category": "football",
+      "title": "Villarreal vs Real Sociedad",
+      "home": "Villarreal",
+      "away": "Real Sociedad",
+      "league": "LaLiga",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50123.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-05T17:30:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/villarreal-real-sociedad.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/villarreal-real-sociedad.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "europe-20261206-19",
+      "category": "football",
+      "title": "Napoli vs Lecce",
+      "home": "Napoli",
+      "away": "Lecce",
+      "league": "Serie A",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-05T19:45:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/napoli-lecce.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/napoli-lecce.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "europe-20261206-20",
+      "category": "football",
+      "title": "Lens vs Le Havre",
+      "home": "Lens",
+      "away": "Le Havre",
+      "league": "Ligue 1",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-05T19:45:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/lens-le-havre.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/lens-le-havre.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "europe-20261206-21",
+      "category": "football",
+      "title": "Monaco vs Angers",
+      "home": "Monaco",
+      "away": "Angers",
+      "league": "Ligue 1",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50023.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-05T19:45:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/monaco-angers.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/monaco-angers.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "europe-20261206-22",
+      "category": "football",
+      "title": "Paris FC vs Le Mans",
+      "home": "Paris FC",
+      "away": "Le Mans",
+      "league": "Ligue 1",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-05T19:45:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/paris-fc-le-mans.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/paris-fc-le-mans.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "europe-20261206-23",
+      "category": "football",
+      "title": "Strasbourg vs Lorient",
+      "home": "Strasbourg",
+      "away": "Lorient",
+      "league": "Ligue 1",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-05T19:45:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/strasbourg-lorient.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/strasbourg-lorient.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "europe-20261206-24",
+      "category": "football",
+      "title": "Brentford vs Manchester City",
+      "home": "Brentford",
+      "away": "Manchester City",
+      "league": "Premier League",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-05T20:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/brentford-man-city.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/brentford-man-city.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "europe-20261206-25",
+      "category": "football",
+      "title": "Barcelona vs Celta Vigo",
       "home": "Barcelona",
-      "away": "Atlético de Madrid",
+      "away": "Celta Vigo",
       "league": "LaLiga",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-      "poster": "",
-      "startAt": "2026-12-02T20:30:00.000Z",
-      "endAt": "",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/53043.png",
       "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://play.aarray.cn/rrty/hd-zh-1-4565599_gqzm.m3u8?auth_key=1796247002-0-0-9781e154e77645ec81a57083428c1380",
-          "kind": "video"
-        }
-      ],
-      "url": "https://play.aarray.cn/rrty/hd-zh-1-4565599_gqzm.m3u8?auth_key=1796247002-0-0-9781e154e77645ec81a57083428c1380",
-      "kind": "video"
-    },
-    {
-      "id": "dfb-20261203-02",
-      "category": "football",
-      "title": "Eintracht Frankfurt vs Borussia Dortmund",
-      "home": "Eintracht Frankfurt",
-      "away": "Borussia Dortmund",
-      "league": "DFB-Pokal",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-      "poster": "",
-      "startAt": "2026-12-02T20:45:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/07808742.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/07808742.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "europe-20261204-01",
-      "category": "football",
-      "title": "Tottenham Hotspur vs Fulham",
-      "home": "Tottenham Hotspur",
-      "away": "Fulham",
-      "league": "Premier League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-      "timeZone": "Asia/Yangon",
-      "startAt": "2026-12-03T20:00:00.000Z",
+      "startAt": "2026-12-05T20:00:00.000Z",
       "endAt": "",
       "statusMode": "auto",
       "homeScore": "",
@@ -364,11 +630,11 @@ window.ANAWAR_CONTENT = {
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/tottenham-fulham.m3u8",
+          "url": "https://example.com/barcelona-celta.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/tottenham-fulham.m3u8",
+      "url": "https://example.com/barcelona-celta.m3u8",
       "kind": "video"
     }
   ]
