@@ -244,20 +244,31 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-06T16:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/tottenham-arsenal.m3u8",
+          "url": "https://live05.wecile.app/live/33982309.m3u8?_t=1796573485848",
+          "kind": "video"
+        },
+        {
+          "label": "HD-2",
+          "url": "https://live05.wecile.app/live/08552895.m3u8?_t=1796573566891",
+          "kind": "video"
+        },
+        {
+          "label": "HD-3",
+          "url": "https://live05.wecile.app/live/02456966.m3u8?_t=1796573589086",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/tottenham-arsenal.m3u8",
+      "url": "https://live05.wecile.app/live/33982309.m3u8?_t=1796573485848",
       "kind": "video"
     },
     {
