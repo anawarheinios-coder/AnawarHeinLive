@@ -202,16 +202,11 @@ window.ANAWAR_CONTENT = {
       "streams": [
         {
           "label": "HD",
-          "url": "https://live05.wecile.app/live/78905744.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-2",
-          "url": "https://live05.wecile.app/live/78905744.m3u8",
+          "url": "https://pull.niur.live/live/stream-9912122_lhd.m3u8?txSecret=6ee55538e00fd45d998ebd0ed0517b66&txTime=6b15d698",
           "kind": "video"
         }
       ],
-      "url": "https://live05.wecile.app/live/78905744.m3u8",
+      "url": "https://pull.niur.live/live/stream-9912122_lhd.m3u8?txSecret=6ee55538e00fd45d998ebd0ed0517b66&txTime=6b15d698",
       "kind": "video"
     },
     {
