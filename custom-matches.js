@@ -218,20 +218,21 @@ window.ANAWAR_CONTENT = {
       "league": "Ligue 1",
       "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/55031.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-06T16:15:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/rennes-brest.m3u8",
+          "url": "https://live05.wecile.app/live/16226575.m3u8?_t=1796572432335",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/rennes-brest.m3u8",
+      "url": "https://live05.wecile.app/live/16226575.m3u8?_t=1796572432335",
       "kind": "video"
     },
     {
