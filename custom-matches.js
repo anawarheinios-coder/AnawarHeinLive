@@ -86,20 +86,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Champions League",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-09T20:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/dortmund-inter.m3u8",
+          "url": "https://live05.wecile.app/live/88508431.m3u8?_t=1796845000852",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/dortmund-inter.m3u8",
+      "url": "https://live05.wecile.app/live/88508431.m3u8?_t=1796845000852",
       "kind": "video"
     },
     {
@@ -111,20 +112,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Champions League",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2048.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-09T20:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/lask-fenerbahce.m3u8",
+          "url": "https://live05.wecile.app/live/99121525.m3u8?_t=1796845359950",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/lask-fenerbahce.m3u8",
+      "url": "https://live05.wecile.app/live/99121525.m3u8?_t=1796845359950",
       "kind": "video"
     },
     {
@@ -136,20 +138,26 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Champions League",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-09T20:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/liverpool-porto.m3u8",
+          "url": "https://live05.wecile.app/live/78905744.m3u8?_t=1796845148173",
+          "kind": "video"
+        },
+        {
+          "label": "HD-2",
+          "url": "https://live05.wecile.app/live/07428422.m3u8?_t=1796845204757",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/liverpool-porto.m3u8",
+      "url": "https://live05.wecile.app/live/78905744.m3u8?_t=1796845148173",
       "kind": "video"
     },
     {
@@ -161,20 +169,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Champions League",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-09T20:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/lens-bodo-glimt.m3u8",
+          "url": "https://live05.wecile.app/live/97885009.m3u8?_t=1796845283036",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/lens-bodo-glimt.m3u8",
+      "url": "https://live05.wecile.app/live/97885009.m3u8?_t=1796845283036",
       "kind": "video"
     },
     {
@@ -186,20 +195,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Champions League",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-09T20:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/psv-atletico.m3u8",
+          "url": "https://live05.wecile.app/live/87547578.m3u8?_t=1796845082367",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/psv-atletico.m3u8",
+      "url": "https://live05.wecile.app/live/87547578.m3u8?_t=1796845082367",
       "kind": "video"
     },
     {
@@ -211,20 +221,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Champions League",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-09T20:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/stuttgart-lille.m3u8",
+          "url": "https://live05.wecile.app/live/07808742.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/stuttgart-lille.m3u8",
+      "url": "https://live05.wecile.app/live/07808742.m3u8",
       "kind": "video"
     }
   ]
