@@ -2,250 +2,6 @@
 window.ANAWAR_CONTENT = {
   "items": [
     {
-      "id": "ucl-20261209-01",
-      "category": "football",
-      "title": "Viking FK vs Feyenoord",
-      "home": "Viking FK",
-      "away": "Feyenoord",
-      "league": "UEFA Champions League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2882.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-      "poster": "",
-      "startAt": "2026-12-08T17:45:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/02456966.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/02456966.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "ucl-20261209-02",
-      "category": "football",
-      "title": "Villarreal vs Sabah FC",
-      "home": "Villarreal",
-      "away": "Sabah FC",
-      "league": "UEFA Champions League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/2609356.png",
-      "poster": "",
-      "startAt": "2026-12-08T17:45:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/16226575.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/16226575.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "ucl-20261209-03",
-      "category": "football",
-      "title": "AEK Athens vs Galatasaray",
-      "home": "AEK Athens",
-      "away": "Galatasaray",
-      "league": "UEFA Champions League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/441.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-      "poster": "",
-      "startAt": "2026-12-08T20:00:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/14707124.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/14707124.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "ucl-20261209-04",
-      "category": "football",
-      "title": "AS Roma vs Sporting CP",
-      "home": "AS Roma",
-      "away": "Sporting CP",
-      "league": "UEFA Champions League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
-      "poster": "",
-      "startAt": "2026-12-08T20:00:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/16226575.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/16226575.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "ucl-20261209-05",
-      "category": "football",
-      "title": "Aston Villa vs Paris Saint-Germain",
-      "home": "Aston Villa",
-      "away": "Paris Saint-Germain",
-      "league": "UEFA Champions League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-      "poster": "",
-      "startAt": "2026-12-08T20:00:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/14830711.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/14830711.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "ucl-20261209-06",
-      "category": "football",
-      "title": "Barcelona vs Manchester City",
-      "home": "Barcelona",
-      "away": "Manchester City",
-      "league": "UEFA Champions League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-      "poster": "",
-      "startAt": "2026-12-08T20:00:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/33982309.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-2",
-          "url": "https://live05.wecile.app/live/02456966.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/33982309.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "ucl-20261209-07",
-      "category": "football",
-      "title": "Bayern Munich vs Slavia Praha",
-      "home": "Bayern Munich",
-      "away": "Slavia Praha",
-      "league": "UEFA Champions League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/52498.png",
-      "poster": "",
-      "startAt": "2026-12-08T20:00:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/78905744.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/78905744.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "ucl-20261209-08",
-      "category": "football",
-      "title": "Manchester United vs RB Leipzig",
-      "home": "Manchester United",
-      "away": "RB Leipzig",
-      "league": "UEFA Champions League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-      "poster": "",
-      "startAt": "2026-12-08T20:00:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/07428422.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-2",
-          "url": "https://live05.wecile.app/live/08552895.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/07428422.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "ucl-20261209-09",
-      "category": "football",
-      "title": "Napoli vs Club Brugge",
-      "home": "Napoli",
-      "away": "Club Brugge",
-      "league": "UEFA Champions League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
-      "poster": "",
-      "startAt": "2026-12-08T20:00:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/97885009.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/97885009.m3u8",
-      "kind": "video"
-    },
-    {
       "id": "ucl-20261210-01",
       "category": "football",
       "title": "Real Betis vs Como",
@@ -254,20 +10,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Champions League",
       "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-09T17:45:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/real-betis-como.m3u8",
+          "url": "https://live05.wecile.app/live/75915087.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/real-betis-como.m3u8",
+      "url": "https://live05.wecile.app/live/75915087.m3u8",
       "kind": "video"
     },
     {
