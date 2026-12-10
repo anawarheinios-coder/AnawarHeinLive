@@ -41,20 +41,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Europa League",
       "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/52327.png",
       "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50111.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-10T17:45:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/az-sturm-graz.m3u8",
+          "url": "https://live05.wecile.app/live/07428422.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/az-sturm-graz.m3u8",
+      "url": "https://live05.wecile.app/live/07428422.m3u8",
       "kind": "video"
     },
     {
@@ -91,20 +92,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Europa League",
       "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/59340.png",
       "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50139.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-10T17:45:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/hapoel-juventus.m3u8",
+          "url": "https://live05.wecile.app/live/02456966.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/hapoel-juventus.m3u8",
+      "url": "https://live05.wecile.app/live/02456966.m3u8",
       "kind": "video"
     },
     {
@@ -116,20 +118,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Europa League",
       "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/2600277.png",
       "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/52916.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-10T17:45:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/jagiellonia-crystal-palace.m3u8",
+          "url": "https://live05.wecile.app/live/33982309.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/jagiellonia-crystal-palace.m3u8",
+      "url": "https://live05.wecile.app/live/33982309.m3u8",
       "kind": "video"
     },
     {
@@ -216,20 +219,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Europa League",
       "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/55031.png",
       "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50164.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-10T17:45:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/rennes-dinamo-zagreb.m3u8",
+          "url": "https://live05.wecile.app/live/87547578.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/rennes-dinamo-zagreb.m3u8",
+      "url": "https://live05.wecile.app/live/87547578.m3u8",
       "kind": "video"
     },
     {
@@ -241,20 +245,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Europa League",
       "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/59030.png",
       "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/2610.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-10T17:45:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/celje-olympiacos.m3u8",
+          "url": "https://live05.wecile.app/live/99121525.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/celje-olympiacos.m3u8",
+      "url": "https://live05.wecile.app/live/99121525.m3u8",
       "kind": "video"
     },
     {
@@ -316,20 +321,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Conference League",
       "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/87960.png",
       "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/63401.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-10T17:45:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/getafe-inter-escaldes.m3u8",
+          "url": "https://live05.wecile.app/live/41943555.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/getafe-inter-escaldes.m3u8",
+      "url": "https://live05.wecile.app/live/41943555.m3u8",
       "kind": "video"
     },
     {
@@ -416,20 +422,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Conference League",
       "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/59880.png",
       "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50084.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-10T17:45:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/freiburg-panathinaikos.m3u8",
+          "url": "https://live05.wecile.app/live/88508431.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/freiburg-panathinaikos.m3u8",
+      "url": "https://live05.wecile.app/live/88508431.m3u8",
       "kind": "video"
     },
     {
@@ -441,20 +448,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Conference League",
       "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/52770.png",
       "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/52336.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-10T17:45:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/brann-braga.m3u8",
+          "url": "https://live05.wecile.app/live/14707124.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/brann-braga.m3u8",
+      "url": "https://live05.wecile.app/live/14707124.m3u8",
       "kind": "video"
     },
     {
