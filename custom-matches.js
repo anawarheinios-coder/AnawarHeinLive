@@ -499,20 +499,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Europa League",
       "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50058.png",
       "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/53360.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-10T20:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/ac-milan-sunderland.m3u8",
+          "url": "https://live05.wecile.app/live/33982309.m3u8?_t=1796931046599",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/ac-milan-sunderland.m3u8",
+      "url": "https://live05.wecile.app/live/33982309.m3u8?_t=1796931046599",
       "kind": "video"
     },
     {
@@ -524,20 +525,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Europa League",
       "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/2601124.png",
       "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/64388.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-10T20:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/bournemouth-plzen.m3u8",
+          "url": "https://live05.wecile.app/live/02456966.m3u8?_t=1796930965639",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/bournemouth-plzen.m3u8",
+      "url": "https://live05.wecile.app/live/02456966.m3u8?_t=1796930965639",
       "kind": "video"
     },
     {
@@ -549,20 +551,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Europa League",
       "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50109.png",
       "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50157.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-10T20:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/leverkusen-besiktas.m3u8",
+          "url": "https://live05.wecile.app/live/78905744.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/leverkusen-besiktas.m3u8",
+      "url": "https://live05.wecile.app/live/78905744.m3u8",
       "kind": "video"
     },
     {
@@ -574,20 +577,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Europa League",
       "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50030.png",
       "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50033.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-10T20:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/salzburg-sparta-praha.m3u8",
+          "url": "https://live05.wecile.app/live/14707124.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/salzburg-sparta-praha.m3u8",
+      "url": "https://live05.wecile.app/live/14707124.m3u8",
       "kind": "video"
     },
     {
@@ -599,20 +603,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Europa League",
       "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/64227.png",
       "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/52298.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-10T20:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/lech-ferencvaros.m3u8",
+          "url": "https://live05.wecile.app/live/18812304.m3u8?_t=1796931493928",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/lech-ferencvaros.m3u8",
+      "url": "https://live05.wecile.app/live/18812304.m3u8?_t=1796931493928",
       "kind": "video"
     },
     {
@@ -624,20 +629,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Europa League",
       "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/5312.png",
       "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/64125.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-10T20:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/lyon-union-sg.m3u8",
+          "url": "https://live05.wecile.app/live/07428422.m3u8?_t=1796931136902",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/lyon-union-sg.m3u8",
+      "url": "https://live05.wecile.app/live/07428422.m3u8?_t=1796931136902",
       "kind": "video"
     },
     {
@@ -649,20 +655,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Europa League",
       "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50044.png",
       "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/52314.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-10T20:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/levski-lillestrom.m3u8",
+          "url": "https://live05.wecile.app/live/97885009.m3u8?_t=1796931337655",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/levski-lillestrom.m3u8",
+      "url": "https://live05.wecile.app/live/97885009.m3u8?_t=1796931337655",
       "kind": "video"
     },
     {
@@ -674,20 +681,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Europa League",
       "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50123.png",
       "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/2603107.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-10T20:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/real-sociedad-torreense.m3u8",
+          "url": "https://live05.wecile.app/live/88508431.m3u8?_t=1796931608039",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/real-sociedad-torreense.m3u8",
+      "url": "https://live05.wecile.app/live/88508431.m3u8?_t=1796931608039",
       "kind": "video"
     },
     {
@@ -749,20 +757,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Conference League",
       "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/2601105.png",
       "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50023.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-10T20:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/brighton-monaco.m3u8",
+          "url": "https://live05.wecile.app/live/08552895.m3u8?_t=1796931282201",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/brighton-monaco.m3u8",
+      "url": "https://live05.wecile.app/live/08552895.m3u8?_t=1796931282201",
       "kind": "video"
     },
     {
@@ -774,20 +783,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Conference League",
       "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/80409.png",
       "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/4608.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-10T20:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/thun-gent.m3u8",
+          "url": "https://live05.wecile.app/live/16226575.m3u8?_t=1796931207301",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/thun-gent.m3u8",
+      "url": "https://live05.wecile.app/live/16226575.m3u8?_t=1796931207301",
       "kind": "video"
     },
     {
@@ -849,20 +859,21 @@ window.ANAWAR_CONTENT = {
       "league": "UEFA Conference League",
       "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/52883.png",
       "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50143.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-10T20:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/sint-truidense-ajax.m3u8",
+          "url": "https://live05.wecile.app/live/07808742.m3u8?_t=1796931432761",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/sint-truidense-ajax.m3u8",
+      "url": "https://live05.wecile.app/live/07808742.m3u8?_t=1796931432761",
       "kind": "video"
     },
     {
