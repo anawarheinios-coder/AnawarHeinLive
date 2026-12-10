@@ -2,16 +2,16 @@
 window.ANAWAR_CONTENT = {
   "items": [
     {
-      "id": "ucl-20261210-01",
+      "id": "uecl-20261210-01",
       "category": "football",
-      "title": "Real Betis vs Como",
-      "home": "Real Betis",
-      "away": "Como",
-      "league": "UEFA Champions League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+      "title": "Kairat Almaty vs Universitatea Craiova",
+      "home": "Kairat Almaty",
+      "away": "Universitatea Craiova",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/79970.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/2606501.png",
       "poster": "",
-      "startAt": "2026-12-09T17:45:00.000Z",
+      "startAt": "2026-12-10T15:30:00.000Z",
       "endAt": "",
       "timeZone": "Asia/Yangon",
       "statusMode": "auto",
@@ -20,222 +20,891 @@ window.ANAWAR_CONTENT = {
       "streams": [
         {
           "label": "HD",
-          "url": "https://live05.wecile.app/live/75915087.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/75915087.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "ucl-20261210-02",
-      "category": "football",
-      "title": "Slovan Bratislava vs Shakhtar Donetsk",
-      "home": "Slovan Bratislava",
-      "away": "Shakhtar Donetsk",
-      "league": "UEFA Champions League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/482.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
-      "timeZone": "Asia/Yangon",
-      "startAt": "2026-12-09T17:45:00.000Z",
-      "endAt": "",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://example.com/slovan-shakhtar.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://example.com/slovan-shakhtar.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "ucl-20261210-03",
-      "category": "football",
-      "title": "Arsenal vs Real Madrid",
-      "home": "Arsenal",
-      "away": "Real Madrid",
-      "league": "UEFA Champions League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-      "timeZone": "Asia/Yangon",
-      "startAt": "2026-12-09T20:00:00.000Z",
-      "endAt": "",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://example.com/arsenal-real-madrid.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://example.com/arsenal-real-madrid.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "ucl-20261210-04",
-      "category": "football",
-      "title": "Borussia Dortmund vs Inter Milan",
-      "home": "Borussia Dortmund",
-      "away": "Inter Milan",
-      "league": "UEFA Champions League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-      "poster": "",
-      "startAt": "2026-12-09T20:00:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/88508431.m3u8?_t=1796845000852",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/88508431.m3u8?_t=1796845000852",
-      "kind": "video"
-    },
-    {
-      "id": "ucl-20261210-05",
-      "category": "football",
-      "title": "LASK vs Fenerbahçe",
-      "home": "LASK",
-      "away": "Fenerbahçe",
-      "league": "UEFA Champions League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2048.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-      "poster": "",
-      "startAt": "2026-12-09T20:00:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/99121525.m3u8?_t=1796845359950",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/99121525.m3u8?_t=1796845359950",
-      "kind": "video"
-    },
-    {
-      "id": "ucl-20261210-06",
-      "category": "football",
-      "title": "Liverpool vs Porto",
-      "home": "Liverpool",
-      "away": "Porto",
-      "league": "UEFA Champions League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
-      "poster": "",
-      "startAt": "2026-12-09T20:00:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/78905744.m3u8?_t=1796845148173",
+          "url": "https://live05.wecile.app/live/08552895.m3u8?_t=1796916438303",
           "kind": "video"
         },
         {
           "label": "HD-2",
-          "url": "https://live05.wecile.app/live/07428422.m3u8?_t=1796845204757",
+          "url": "https://live05.yefpwmc.app/live/08552895_tsc.m3u8?_t=1796916448256",
           "kind": "video"
         }
       ],
-      "url": "https://live05.wecile.app/live/78905744.m3u8?_t=1796845148173",
+      "url": "https://live05.wecile.app/live/08552895.m3u8?_t=1796916438303",
       "kind": "video"
     },
     {
-      "id": "ucl-20261210-07",
+      "id": "uel-20261211-01",
       "category": "football",
-      "title": "Lens vs Bodø/Glimt",
-      "home": "Lens",
-      "away": "Bodø/Glimt",
-      "league": "UEFA Champions League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
-      "poster": "",
-      "startAt": "2026-12-09T20:00:00.000Z",
-      "endAt": "",
+      "title": "AZ Alkmaar vs Sturm Graz",
+      "home": "AZ Alkmaar",
+      "away": "Sturm Graz",
+      "league": "UEFA Europa League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/52327.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50111.png",
       "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T17:45:00.000Z",
+      "endAt": "",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://live05.wecile.app/live/97885009.m3u8?_t=1796845283036",
+          "url": "https://example.com/az-sturm-graz.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://live05.wecile.app/live/97885009.m3u8?_t=1796845283036",
+      "url": "https://example.com/az-sturm-graz.m3u8",
       "kind": "video"
     },
     {
-      "id": "ucl-20261210-08",
+      "id": "uel-20261211-02",
       "category": "football",
-      "title": "PSV Eindhoven vs Atlético de Madrid",
-      "home": "PSV Eindhoven",
-      "away": "Atlético de Madrid",
-      "league": "UEFA Champions League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-      "poster": "",
-      "startAt": "2026-12-09T20:00:00.000Z",
-      "endAt": "",
+      "title": "Ararat-Armenia vs N.E.C. Nijmegen",
+      "home": "Ararat-Armenia",
+      "away": "N.E.C. Nijmegen",
+      "league": "UEFA Europa League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/2610304.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/52330.png",
       "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T17:45:00.000Z",
+      "endAt": "",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://live05.wecile.app/live/87547578.m3u8?_t=1796845082367",
+          "url": "https://example.com/ararat-nijmegen.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://live05.wecile.app/live/87547578.m3u8?_t=1796845082367",
+      "url": "https://example.com/ararat-nijmegen.m3u8",
       "kind": "video"
     },
     {
-      "id": "ucl-20261210-09",
+      "id": "uel-20261211-03",
       "category": "football",
-      "title": "VfB Stuttgart vs Lille",
-      "home": "VfB Stuttgart",
-      "away": "Lille",
-      "league": "UEFA Champions League",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
-      "poster": "",
-      "startAt": "2026-12-09T20:00:00.000Z",
-      "endAt": "",
+      "title": "Hapoel Beer-Sheva vs Juventus",
+      "home": "Hapoel Beer-Sheva",
+      "away": "Juventus",
+      "league": "UEFA Europa League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/59340.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50139.png",
       "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T17:45:00.000Z",
+      "endAt": "",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://live05.wecile.app/live/07808742.m3u8",
+          "url": "https://example.com/hapoel-juventus.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://live05.wecile.app/live/07808742.m3u8",
+      "url": "https://example.com/hapoel-juventus.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uel-20261211-04",
+      "category": "football",
+      "title": "Jagiellonia vs Crystal Palace",
+      "home": "Jagiellonia",
+      "away": "Crystal Palace",
+      "league": "UEFA Europa League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/2600277.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/52916.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T17:45:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/jagiellonia-crystal-palace.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/jagiellonia-crystal-palace.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uel-20261211-05",
+      "category": "football",
+      "title": "Marseille vs Celta Vigo",
+      "home": "Marseille",
+      "away": "Celta Vigo",
+      "league": "UEFA Europa League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/52748.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/53043.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T17:45:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/marseille-celta.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/marseille-celta.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uel-20261211-06",
+      "category": "football",
+      "title": "Omonia vs Celtic",
+      "home": "Omonia",
+      "away": "Celtic",
+      "league": "UEFA Europa League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50077.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50050.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T17:45:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/omonia-celtic.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/omonia-celtic.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uel-20261211-07",
+      "category": "football",
+      "title": "Anderlecht vs Hoffenheim",
+      "home": "Anderlecht",
+      "away": "Hoffenheim",
+      "league": "UEFA Europa League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50074.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/2600431.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T17:45:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/anderlecht-hoffenheim.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/anderlecht-hoffenheim.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uel-20261211-08",
+      "category": "football",
+      "title": "Rennes vs Dinamo Zagreb",
+      "home": "Rennes",
+      "away": "Dinamo Zagreb",
+      "league": "UEFA Europa League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/55031.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50164.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T17:45:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/rennes-dinamo-zagreb.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/rennes-dinamo-zagreb.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uel-20261211-09",
+      "category": "football",
+      "title": "Celje vs Olympiacos",
+      "home": "Celje",
+      "away": "Olympiacos",
+      "league": "UEFA Europa League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/59030.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/2610.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T17:45:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/celje-olympiacos.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/celje-olympiacos.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uecl-20261211-02",
+      "category": "football",
+      "title": "FC Copenhagen vs Lugano",
+      "home": "FC Copenhagen",
+      "away": "Lugano",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/52709.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/8538.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T17:45:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/copenhagen-lugano.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/copenhagen-lugano.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uecl-20261211-03",
+      "category": "football",
+      "title": "Iberia Tbilisi vs Crvena Zvezda",
+      "home": "Iberia Tbilisi",
+      "away": "Crvena Zvezda",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/2605905.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50069.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T17:45:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/iberia-crvena-zvezda.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/iberia-crvena-zvezda.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uecl-20261211-04",
+      "category": "football",
+      "title": "Getafe vs Inter Escaldes",
+      "home": "Getafe",
+      "away": "Inter Escaldes",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/87960.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/63401.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T17:45:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/getafe-inter-escaldes.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/getafe-inter-escaldes.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uecl-20261211-05",
+      "category": "football",
+      "title": "KuPS Kuopio vs CSKA Sofia",
+      "home": "KuPS Kuopio",
+      "away": "CSKA Sofia",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/52350.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/2608297.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T17:45:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/kups-cska-sofia.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/kups-cska-sofia.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uecl-20261211-06",
+      "category": "football",
+      "title": "Lincoln Red Imps vs Midtjylland",
+      "home": "Lincoln Red Imps",
+      "away": "Midtjylland",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/2605572.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/75795.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T17:45:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/lincoln-midtjylland.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/lincoln-midtjylland.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uecl-20261211-07",
+      "category": "football",
+      "title": "Riga vs Atalanta",
+      "home": "Riga",
+      "away": "Atalanta",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/2607924.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/52816.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T17:45:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/riga-atalanta.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/riga-atalanta.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uecl-20261211-08",
+      "category": "football",
+      "title": "Freiburg vs Panathinaikos",
+      "home": "Freiburg",
+      "away": "Panathinaikos",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/59880.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50084.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T17:45:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/freiburg-panathinaikos.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/freiburg-panathinaikos.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uecl-20261211-09",
+      "category": "football",
+      "title": "Brann vs Braga",
+      "home": "Brann",
+      "away": "Braga",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/52770.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/52336.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T17:45:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/brann-braga.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/brann-braga.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uecl-20261211-10",
+      "category": "football",
+      "title": "Trabzonspor vs Jablonec",
+      "home": "Trabzonspor",
+      "away": "Jablonec",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/52731.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/62169.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T17:45:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/trabzonspor-jablonec.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/trabzonspor-jablonec.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uel-20261211-10",
+      "category": "football",
+      "title": "AC Milan vs Sunderland",
+      "home": "AC Milan",
+      "away": "Sunderland",
+      "league": "UEFA Europa League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50058.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/53360.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T20:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/ac-milan-sunderland.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/ac-milan-sunderland.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uel-20261211-11",
+      "category": "football",
+      "title": "Bournemouth vs Viktoria Plzeň",
+      "home": "Bournemouth",
+      "away": "Viktoria Plzeň",
+      "league": "UEFA Europa League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/2601124.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/64388.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T20:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/bournemouth-plzen.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/bournemouth-plzen.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uel-20261211-12",
+      "category": "football",
+      "title": "Bayer Leverkusen vs Beşiktaş",
+      "home": "Bayer Leverkusen",
+      "away": "Beşiktaş",
+      "league": "UEFA Europa League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50109.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50157.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T20:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/leverkusen-besiktas.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/leverkusen-besiktas.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uel-20261211-13",
+      "category": "football",
+      "title": "Salzburg vs Sparta Praha",
+      "home": "Salzburg",
+      "away": "Sparta Praha",
+      "league": "UEFA Europa League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50030.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50033.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T20:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/salzburg-sparta-praha.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/salzburg-sparta-praha.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uel-20261211-14",
+      "category": "football",
+      "title": "Lech Poznań vs Ferencváros",
+      "home": "Lech Poznań",
+      "away": "Ferencváros",
+      "league": "UEFA Europa League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/64227.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/52298.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T20:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/lech-ferencvaros.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/lech-ferencvaros.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uel-20261211-15",
+      "category": "football",
+      "title": "Lyon vs Union Saint-Gilloise",
+      "home": "Lyon",
+      "away": "Union Saint-Gilloise",
+      "league": "UEFA Europa League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/5312.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/64125.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T20:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/lyon-union-sg.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/lyon-union-sg.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uel-20261211-16",
+      "category": "football",
+      "title": "Levski Sofia vs Lillestrøm",
+      "home": "Levski Sofia",
+      "away": "Lillestrøm",
+      "league": "UEFA Europa League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50044.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/52314.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T20:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/levski-lillestrom.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/levski-lillestrom.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uel-20261211-17",
+      "category": "football",
+      "title": "Real Sociedad vs Torreense",
+      "home": "Real Sociedad",
+      "away": "Torreense",
+      "league": "UEFA Europa League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50123.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/2603107.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T20:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/real-sociedad-torreense.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/real-sociedad-torreense.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uel-20261211-18",
+      "category": "football",
+      "title": "Benfica vs OFI Crete",
+      "home": "Benfica",
+      "away": "OFI Crete",
+      "league": "UEFA Europa League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50147.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/52953.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T20:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/benfica-ofi-crete.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/benfica-ofi-crete.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uecl-20261211-11",
+      "category": "football",
+      "title": "Aarhus vs Twente",
+      "home": "Aarhus",
+      "away": "Twente",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50019.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/52818.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T20:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/aarhus-twente.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/aarhus-twente.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uecl-20261211-12",
+      "category": "football",
+      "title": "Brighton vs Monaco",
+      "home": "Brighton",
+      "away": "Monaco",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/2601105.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50023.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T20:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/brighton-monaco.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/brighton-monaco.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uecl-20261211-13",
+      "category": "football",
+      "title": "Thun vs Gent",
+      "home": "Thun",
+      "away": "Gent",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/80409.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/4608.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T20:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/thun-gent.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/thun-gent.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uecl-20261211-14",
+      "category": "football",
+      "title": "Hearts vs Borac Banja Luka",
+      "home": "Hearts",
+      "away": "Borac Banja Luka",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50120.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50104.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T20:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/hearts-borac.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/hearts-borac.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uecl-20261211-15",
+      "category": "football",
+      "title": "Hajduk Split vs Nordsjælland",
+      "home": "Hajduk Split",
+      "away": "Nordsjælland",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/52359.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/79940.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T20:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/hajduk-nordsjaelland.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/hajduk-nordsjaelland.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uecl-20261211-16",
+      "category": "football",
+      "title": "Sint-Truidense vs Ajax",
+      "home": "Sint-Truidense",
+      "away": "Ajax",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/52883.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/50143.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T20:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/sint-truidense-ajax.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/sint-truidense-ajax.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uecl-20261211-17",
+      "category": "football",
+      "title": "Egnatia vs Kauno Žalgiris",
+      "home": "Egnatia",
+      "away": "Kauno Žalgiris",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/88148.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/2605907.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T20:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/egnatia-kauno-zalgiris.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/egnatia-kauno-zalgiris.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "uecl-20261211-18",
+      "category": "football",
+      "title": "Mjällby vs Pafos",
+      "home": "Mjällby",
+      "away": "Pafos",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/74233.png",
+      "awayLogo": "https://img.uefa.com/imgml/TP/teams/logos/500x500/2609532.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-10T20:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/mjallby-pafos.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/mjallby-pafos.m3u8",
       "kind": "video"
     }
   ]
