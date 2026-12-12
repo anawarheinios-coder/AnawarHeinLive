@@ -62,20 +62,21 @@ window.ANAWAR_CONTENT = {
       "league": "Bundesliga",
       "homeLogo": "https://media.api-sports.io/football/teams/165.png",
       "awayLogo": "https://media.api-sports.io/football/teams/170.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-12T14:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/dortmund.m3u8",
+          "url": "https://live05.wecile.app/live/75915087.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/dortmund.m3u8",
+      "url": "https://live05.wecile.app/live/75915087.m3u8",
       "kind": "video"
     },
     {
@@ -87,20 +88,21 @@ window.ANAWAR_CONTENT = {
       "league": "Bundesliga",
       "homeLogo": "https://media.api-sports.io/football/teams/192.png",
       "awayLogo": "https://media.api-sports.io/football/teams/173.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-12T14:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/leipzig.m3u8",
+          "url": "https://live05.wecile.app/live/88508431.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/leipzig.m3u8",
+      "url": "https://live05.wecile.app/live/88508431.m3u8",
       "kind": "video"
     },
     {
@@ -112,20 +114,21 @@ window.ANAWAR_CONTENT = {
       "league": "Bundesliga",
       "homeLogo": "https://media.api-sports.io/football/teams/185.png",
       "awayLogo": "https://tmssl.akamaized.net/images/wappen/head/64.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-12T14:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/paderborn.m3u8",
+          "url": "https://live05.wecile.app/live/07808742.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/paderborn.m3u8",
+      "url": "https://live05.wecile.app/live/07808742.m3u8",
       "kind": "video"
     },
     {
@@ -137,20 +140,21 @@ window.ANAWAR_CONTENT = {
       "league": "Bundesliga",
       "homeLogo": "https://media.api-sports.io/football/teams/172.png",
       "awayLogo": "https://media.api-sports.io/football/teams/182.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-12T14:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/stuttgart.m3u8",
+          "url": "https://live05.wecile.app/live/97885009.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/stuttgart.m3u8",
+      "url": "https://live05.wecile.app/live/97885009.m3u8",
       "kind": "video"
     },
     {
