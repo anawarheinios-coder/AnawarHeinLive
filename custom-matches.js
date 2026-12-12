@@ -36,20 +36,21 @@ window.ANAWAR_CONTENT = {
       "league": "Serie A",
       "homeLogo": "https://media.api-sports.io/football/teams/490.png",
       "awayLogo": "https://media.api-sports.io/football/teams/517.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-12T14:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/cagliari.m3u8",
+          "url": "https://live05.wecile.app/live/75748097.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/cagliari.m3u8",
+      "url": "https://live05.wecile.app/live/75748097.m3u8",
       "kind": "video"
     },
     {
