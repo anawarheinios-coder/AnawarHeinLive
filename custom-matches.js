@@ -248,20 +248,21 @@ window.ANAWAR_CONTENT = {
       "league": "La Liga",
       "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/897.png",
       "awayLogo": "https://media.api-sports.io/football/teams/531.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-13T15:15:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/bilbao.m3u8",
+          "url": "https://playback.livetl004.com/live/6ae3500b1ba0f2f86b29d7a5.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/bilbao.m3u8",
+      "url": "https://playback.livetl004.com/live/6ae3500b1ba0f2f86b29d7a5.m3u8",
       "kind": "video"
     },
     {
@@ -273,20 +274,21 @@ window.ANAWAR_CONTENT = {
       "league": "Ligue 1",
       "homeLogo": "https://media.api-sports.io/football/teams/94.png",
       "awayLogo": "https://media.api-sports.io/football/teams/91.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-13T16:15:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/monaco.m3u8",
+          "url": "https://wncdnhls-global.losartang.org/nQZuGPAo1E4AQap7Id7l5g:1/1797182672/live/vsc-channel-5.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/monaco.m3u8",
+      "url": "https://wncdnhls-global.losartang.org/nQZuGPAo1E4AQap7Id7l5g:1/1797182672/live/vsc-channel-5.m3u8",
       "kind": "video"
     },
     {
@@ -298,25 +300,31 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://media.api-sports.io/football/teams/1346.png",
       "awayLogo": "https://media.api-sports.io/football/teams/66.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-13T16:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/astonvilla.m3u8",
+          "url": "https://playback.livetl005.com/live/69aa9525f5ec459ae275b43f.m3u8",
           "kind": "video"
         },
         {
           "label": "HD-2",
-          "url": "https://example.com/astonvilla2.m3u8",
+          "url": "https://wncdnhls-global.losartang.org/UdmO92awi52gl5ZjDD2uHw:1/1797182772/live/vsc-channel-8.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "HD-3",
+          "url": "https://playback.livetl005.com/live/6a5b13ceb36a14387baeddaa.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/astonvilla.m3u8",
+      "url": "https://playback.livetl005.com/live/69aa9525f5ec459ae275b43f.m3u8",
       "kind": "video"
     },
     {
@@ -328,25 +336,26 @@ window.ANAWAR_CONTENT = {
       "league": "Bundesliga",
       "homeLogo": "https://media.api-sports.io/football/teams/167.png",
       "awayLogo": "https://media.api-sports.io/football/teams/157.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-13T16:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/bayern.m3u8",
+          "url": "https://wncdnhls-global.losartang.org/8KjmNai5WoxmnDWNJZR0RA:1/1797182861/live/vsc-channel-12.m3u8",
           "kind": "video"
         },
         {
           "label": "HD-2",
-          "url": "https://example.com/bayern2.m3u8",
+          "url": "https://live05.wecile.app/live/07428422.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/bayern.m3u8",
+      "url": "https://wncdnhls-global.losartang.org/8KjmNai5WoxmnDWNJZR0RA:1/1797182861/live/vsc-channel-12.m3u8",
       "kind": "video"
     },
     {
