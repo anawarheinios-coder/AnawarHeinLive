@@ -92,7 +92,7 @@ window.ANAWAR_CONTENT = {
         },
         {
           "label": "HD-3",
-          "url": "https://example.com/arsenal3.m3u8",
+          "url": "https://wncdnhls-global.losartang.org/sJup0m21grWEmiRTbtnCUg:1/1797173681/live/vsc-channel-7.m3u8",
           "kind": "video"
         }
       ],
@@ -150,6 +150,11 @@ window.ANAWAR_CONTENT = {
         {
           "label": "HD",
           "url": "https://live05.wecile.app/live/78905744.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "HD-2",
+          "url": "https://wncdnhls-global.losartang.org/jYw5P-sr1Duo5qveJr91HQ:1/1797173840/live/vsc-channel-9.m3u8",
           "kind": "video"
         }
       ],
