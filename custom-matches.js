@@ -533,6 +533,11 @@ window.ANAWAR_CONTENT = {
           "label": "HD",
           "url": "https://live05.wecile.app/live/16226575.m3u8",
           "kind": "video"
+        },
+        {
+          "label": "VIP",
+          "url": "https://wncdnhls-global.losartang.org/2-0ADLj0iIxy5RvfiiLm0w:1/1797194868/live/vsc-channel-18.m3u8",
+          "kind": "video"
         }
       ],
       "url": "https://live05.wecile.app/live/16226575.m3u8",
@@ -558,6 +563,11 @@ window.ANAWAR_CONTENT = {
         {
           "label": "HD",
           "url": "https://live05.wecile.app/live/07808742.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "VIP",
+          "url": "https://wncdnhls-global.losartang.org/HF9bHlXkhncF8wCCAuKeQA:1/1797194980/live/vsc-channel-19.m3u8",
           "kind": "video"
         }
       ],
@@ -589,6 +599,11 @@ window.ANAWAR_CONTENT = {
         {
           "label": "HD-2",
           "url": "https://example.com/realmadrid2.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "VIP",
+          "url": "https://wncdnhls-global.losartang.org/m8z3KQvFXTPL-xOhG_K50g:1/1797195116/live/vsc-channel-6.m3u8",
           "kind": "video"
         }
       ],
