@@ -424,20 +424,21 @@ window.ANAWAR_CONTENT = {
       "league": "Bundesliga",
       "homeLogo": "https://media.api-sports.io/football/teams/162.png",
       "awayLogo": "https://media.api-sports.io/football/teams/168.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-13T18:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/leverkusen.m3u8",
+          "url": "https://wncdnhls-global.losartang.org/RXsDhYpCffIaKGrdjAQ8Rg:1/1797190060/live/vsc-channel-9.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/leverkusen.m3u8",
+      "url": "https://wncdnhls-global.losartang.org/RXsDhYpCffIaKGrdjAQ8Rg:1/1797190060/live/vsc-channel-9.m3u8",
       "kind": "video"
     },
     {
