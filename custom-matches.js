@@ -222,20 +222,21 @@ window.ANAWAR_CONTENT = {
       "league": "Bundesliga",
       "homeLogo": "https://media.api-sports.io/football/teams/164.png",
       "awayLogo": "https://media.api-sports.io/football/teams/160.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-13T14:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/mainz.m3u8",
+          "url": "https://live05.wecile.app/live/41943555.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/mainz.m3u8",
+      "url": "https://live05.wecile.app/live/41943555.m3u8",
       "kind": "video"
     },
     {
