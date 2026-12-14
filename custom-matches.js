@@ -36,30 +36,26 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://media.api-sports.io/football/teams/64.png",
       "awayLogo": "https://media.api-sports.io/football/teams/47.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-14T20:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/tottenham.m3u8",
+          "url": "https://wncdnhls-global.losartang.org/PgD1B_L__LT5DDmMQ6ZvoA:1/1797281242/live/vsc-channel-6.m3u8",
           "kind": "video"
         },
         {
           "label": "HD-2",
-          "url": "https://example.com/tottenham2.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-3",
-          "url": "https://example.com/tottenham3.m3u8",
+          "url": "https://live05.wecile.app/live/33982309.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/tottenham.m3u8",
+      "url": "https://wncdnhls-global.losartang.org/PgD1B_L__LT5DDmMQ6ZvoA:1/1797281242/live/vsc-channel-6.m3u8",
       "kind": "video"
     },
     {
@@ -71,50 +67,21 @@ window.ANAWAR_CONTENT = {
       "league": "La Liga",
       "homeLogo": "https://media.api-sports.io/football/teams/540.png",
       "awayLogo": "https://media.api-sports.io/football/teams/538.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-14T20:00:00.000Z",
       "endAt": "",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://example.com/celta.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://example.com/celta.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "benfica-braga-1512",
-      "category": "football",
-      "title": "Benfica vs SC Braga",
-      "home": "Benfica",
-      "away": "SC Braga",
-      "league": "Liga Portugal",
-      "homeLogo": "https://media.api-sports.io/football/teams/211.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/217.png",
       "timeZone": "Asia/Yangon",
-      "startAt": "2026-12-14T20:15:00.000Z",
-      "endAt": "",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/benfica.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-2",
-          "url": "https://example.com/benfica2.m3u8",
+          "url": "https://wncdnhls-global.losartang.org/qcIf1m5vBCzzfNKEArkInQ:1/1797281310/live/vsc-channel-10.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/benfica.m3u8",
+      "url": "https://wncdnhls-global.losartang.org/qcIf1m5vBCzzfNKEArkInQ:1/1797281310/live/vsc-channel-10.m3u8",
       "kind": "video"
     }
   ]
