@@ -2,16 +2,16 @@
 window.ANAWAR_CONTENT = {
   "items": [
     {
-      "id": "lazio-roma-1312",
+      "id": "juventus-monza-1512",
       "category": "football",
-      "title": "Lazio vs AS Roma",
-      "home": "Lazio",
-      "away": "AS Roma",
+      "title": "Juventus vs Monza",
+      "home": "Juventus",
+      "away": "Monza",
       "league": "Serie A",
-      "homeLogo": "https://media.api-sports.io/football/teams/487.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/497.png",
+      "homeLogo": "https://media.api-sports.io/football/teams/496.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/1579.png",
       "poster": "",
-      "startAt": "2026-12-13T11:30:00.000Z",
+      "startAt": "2026-12-14T19:45:00.000Z",
       "endAt": "",
       "timeZone": "Asia/Yangon",
       "statusMode": "auto",
@@ -20,594 +20,101 @@ window.ANAWAR_CONTENT = {
       "streams": [
         {
           "label": "HD",
-          "url": "https://wncdnhls-global.losartang.org/35DvphbqPNgQTQi0g_-NxA:1/1797164714/live/vsc-channel-7.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-2",
-          "url": "https://live05.wecile.app/live/08552895.m3u8",
+          "url": "https://wncdnhls-global.losartang.org/dCQYOyOzKumhiOMzKgdupw:1/1797280698/live/vsc-channel-7.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://wncdnhls-global.losartang.org/35DvphbqPNgQTQi0g_-NxA:1/1797164714/live/vsc-channel-7.m3u8",
+      "url": "https://wncdnhls-global.losartang.org/dCQYOyOzKumhiOMzKgdupw:1/1797280698/live/vsc-channel-7.m3u8",
       "kind": "video"
     },
     {
-      "id": "atletico-valencia-1312",
+      "id": "hull-tottenham-1512",
       "category": "football",
-      "title": "Atletico Madrid vs Valencia",
-      "home": "Atletico Madrid",
-      "away": "Valencia",
-      "league": "La Liga",
-      "homeLogo": "https://media.api-sports.io/football/teams/530.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/532.png",
-      "poster": "",
-      "startAt": "2026-12-13T13:00:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://wncdnhls-global.losartang.org/s6mOB_WfVBdBNhvNeRXnpw:1/1797169919/live/vsc-channel-10.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-2",
-          "url": "https://live05.wecile.app/live/75915087.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://wncdnhls-global.losartang.org/s6mOB_WfVBdBNhvNeRXnpw:1/1797169919/live/vsc-channel-10.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "arsenal-bournemouth-1312",
-      "category": "football",
-      "title": "Arsenal vs Bournemouth",
-      "home": "Arsenal",
-      "away": "Bournemouth",
+      "title": "Hull City vs Tottenham Hotspur",
+      "home": "Hull City",
+      "away": "Tottenham Hotspur",
       "league": "Premier League",
-      "homeLogo": "https://media.api-sports.io/football/teams/42.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/35.png",
-      "poster": "",
-      "startAt": "2026-12-13T14:00:00.000Z",
-      "endAt": "",
+      "homeLogo": "https://media.api-sports.io/football/teams/64.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/47.png",
       "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-14T20:00:00.000Z",
+      "endAt": "",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://live05.wecile.app/live/33982309.m3u8",
+          "url": "https://example.com/tottenham.m3u8",
           "kind": "video"
         },
         {
           "label": "HD-2",
-          "url": "https://live05.wecile.app/live/33982309.m3u8",
+          "url": "https://example.com/tottenham2.m3u8",
           "kind": "video"
         },
         {
           "label": "HD-3",
-          "url": "https://wncdnhls-global.losartang.org/sJup0m21grWEmiRTbtnCUg:1/1797173681/live/vsc-channel-7.m3u8",
+          "url": "https://example.com/tottenham3.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://live05.wecile.app/live/33982309.m3u8",
+      "url": "https://example.com/tottenham.m3u8",
       "kind": "video"
     },
     {
-      "id": "brighton-everton-1312",
+      "id": "espanyol-celta-1512",
       "category": "football",
-      "title": "Brighton vs Everton",
-      "home": "Brighton",
-      "away": "Everton",
-      "league": "Premier League",
-      "homeLogo": "https://media.api-sports.io/football/teams/51.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/45.png",
-      "poster": "",
-      "startAt": "2026-12-13T14:00:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/08552895.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-2",
-          "url": "https://live05.wecile.app/live/08552895.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/08552895.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "sunderland-forest-1312",
-      "category": "football",
-      "title": "Sunderland vs Nottingham Forest",
-      "home": "Sunderland",
-      "away": "Nottingham Forest",
-      "league": "Premier League",
-      "homeLogo": "https://media.api-sports.io/football/teams/746.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/65.png",
-      "poster": "",
-      "startAt": "2026-12-13T14:00:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/78905744.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-2",
-          "url": "https://wncdnhls-global.losartang.org/jYw5P-sr1Duo5qveJr91HQ:1/1797173840/live/vsc-channel-9.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/78905744.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "inter-torino-1312",
-      "category": "football",
-      "title": "Inter Milan vs Torino",
-      "home": "Inter Milan",
-      "away": "Torino",
-      "league": "Serie A",
-      "homeLogo": "https://media.api-sports.io/football/teams/505.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/503.png",
-      "poster": "",
-      "startAt": "2026-12-13T14:00:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/14707124.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/14707124.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "lorient-lille-1312",
-      "category": "football",
-      "title": "Lorient vs Lille",
-      "home": "Lorient",
-      "away": "Lille",
-      "league": "Ligue 1",
-      "homeLogo": "https://media.api-sports.io/football/teams/97.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/79.png",
-      "poster": "",
-      "startAt": "2026-12-13T14:00:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/07428422.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/07428422.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "mainz-freiburg-1312",
-      "category": "football",
-      "title": "Mainz 05 vs Freiburg",
-      "home": "Mainz 05",
-      "away": "Freiburg",
-      "league": "Bundesliga",
-      "homeLogo": "https://media.api-sports.io/football/teams/164.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/160.png",
-      "poster": "",
-      "startAt": "2026-12-13T14:30:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/41943555.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/41943555.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "deportivo-bilbao-1312",
-      "category": "football",
-      "title": "Deportivo La Coruna vs Athletic Bilbao",
-      "home": "Deportivo La Coruna",
-      "away": "Athletic Bilbao",
+      "title": "Espanyol vs Celta Vigo",
+      "home": "Espanyol",
+      "away": "Celta Vigo",
       "league": "La Liga",
-      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/897.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/531.png",
-      "poster": "",
-      "startAt": "2026-12-13T15:15:00.000Z",
-      "endAt": "",
+      "homeLogo": "https://media.api-sports.io/football/teams/540.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/538.png",
       "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-14T20:00:00.000Z",
+      "endAt": "",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://playback.livetl004.com/live/6ae3500b1ba0f2f86b29d7a5.m3u8",
+          "url": "https://example.com/celta.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://playback.livetl004.com/live/6ae3500b1ba0f2f86b29d7a5.m3u8",
+      "url": "https://example.com/celta.m3u8",
       "kind": "video"
     },
     {
-      "id": "rennes-monaco-1312",
+      "id": "benfica-braga-1512",
       "category": "football",
-      "title": "Rennes vs AS Monaco",
-      "home": "Rennes",
-      "away": "AS Monaco",
-      "league": "Ligue 1",
-      "homeLogo": "https://media.api-sports.io/football/teams/94.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/91.png",
-      "poster": "",
-      "startAt": "2026-12-13T16:15:00.000Z",
-      "endAt": "",
+      "title": "Benfica vs SC Braga",
+      "home": "Benfica",
+      "away": "SC Braga",
+      "league": "Liga Portugal",
+      "homeLogo": "https://media.api-sports.io/football/teams/211.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/217.png",
       "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-14T20:15:00.000Z",
+      "endAt": "",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://wncdnhls-global.losartang.org/nQZuGPAo1E4AQap7Id7l5g:1/1797182672/live/vsc-channel-5.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://wncdnhls-global.losartang.org/nQZuGPAo1E4AQap7Id7l5g:1/1797182672/live/vsc-channel-5.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "coventry-villa-1312",
-      "category": "football",
-      "title": "Coventry City vs Aston Villa",
-      "home": "Coventry City",
-      "away": "Aston Villa",
-      "league": "Premier League",
-      "homeLogo": "https://media.api-sports.io/football/teams/1346.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/66.png",
-      "poster": "",
-      "startAt": "2026-12-13T16:30:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://playback.livetl005.com/live/69aa9525f5ec459ae275b43f.m3u8",
+          "url": "https://example.com/benfica.m3u8",
           "kind": "video"
         },
         {
           "label": "HD-2",
-          "url": "https://wncdnhls-global.losartang.org/UdmO92awi52gl5ZjDD2uHw:1/1797182772/live/vsc-channel-8.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-3",
-          "url": "https://playback.livetl005.com/live/6a5b13ceb36a14387baeddaa.m3u8",
+          "url": "https://example.com/benfica2.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://playback.livetl005.com/live/69aa9525f5ec459ae275b43f.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "hoffenheim-bayern-1312",
-      "category": "football",
-      "title": "Hoffenheim vs Bayern Munich",
-      "home": "Hoffenheim",
-      "away": "Bayern Munich",
-      "league": "Bundesliga",
-      "homeLogo": "https://media.api-sports.io/football/teams/167.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/157.png",
-      "poster": "",
-      "startAt": "2026-12-13T16:30:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://wncdnhls-global.losartang.org/8KjmNai5WoxmnDWNJZR0RA:1/1797182861/live/vsc-channel-12.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-2",
-          "url": "https://live05.wecile.app/live/07428422.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://wncdnhls-global.losartang.org/8KjmNai5WoxmnDWNJZR0RA:1/1797182861/live/vsc-channel-12.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "parma-fiorentina-1312",
-      "category": "football",
-      "title": "Parma vs Fiorentina",
-      "home": "Parma",
-      "away": "Fiorentina",
-      "league": "Serie A",
-      "homeLogo": "https://media.api-sports.io/football/teams/523.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/502.png",
-      "poster": "",
-      "startAt": "2026-12-13T17:00:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/75748097.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/75748097.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "sociedad-getafe-1412",
-      "category": "football",
-      "title": "Real Sociedad vs Getafe",
-      "home": "Real Sociedad",
-      "away": "Getafe",
-      "league": "La Liga",
-      "homeLogo": "https://media.api-sports.io/football/teams/548.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/546.png",
-      "poster": "",
-      "startAt": "2026-12-13T17:30:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/75915087.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-2",
-          "url": "https://wncdnhls-global.losartang.org/7Y7t5cjNRJdzRw_Ugzoahg:1/1797186063/live/vsc-channel-10.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/75915087.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "bremen-leverkusen-1412",
-      "category": "football",
-      "title": "Werder Bremen vs Bayer Leverkusen",
-      "home": "Werder Bremen",
-      "away": "Bayer Leverkusen",
-      "league": "Bundesliga",
-      "homeLogo": "https://media.api-sports.io/football/teams/162.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/168.png",
-      "poster": "",
-      "startAt": "2026-12-13T18:30:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://wncdnhls-global.losartang.org/RXsDhYpCffIaKGrdjAQ8Rg:1/1797190060/live/vsc-channel-9.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://wncdnhls-global.losartang.org/RXsDhYpCffIaKGrdjAQ8Rg:1/1797190060/live/vsc-channel-9.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "palace-manutd-1412",
-      "category": "football",
-      "title": "Crystal Palace vs Manchester United",
-      "home": "Crystal Palace",
-      "away": "Manchester United",
-      "league": "Premier League",
-      "homeLogo": "https://media.api-sports.io/football/teams/52.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/33.png",
-      "poster": "",
-      "startAt": "2026-12-13T19:00:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "VIP-1",
-          "url": "https://playback.livetl005.com/live/69aa9525f5ec459ae275b43f.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "Backup",
-          "url": "https://playback.livetl004.com/live/69aa9525f5ec459ae275b43f.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "VIP-2",
-          "url": "https://playback.livetl005.com/live/6a5b13ceb36a14387baeddaa.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "Backup",
-          "url": "https://playback.livetl004.com/live/6a5b13ceb36a14387baeddaa.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "VIP-3",
-          "url": "https://playback.livetl005.com/live/6a2a59b347bbddd62a8dc4e4.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "Backup",
-          "url": "https://playback.livetl004.com/live/6a2a59b347bbddd62a8dc4e4.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-1",
-          "url": "https://live05.wecile.app/live/33982309.m3u8?_t=1797187556374",
-          "kind": "video"
-        },
-        {
-          "label": "HD-2",
-          "url": "https://live05.wecile.app/live/08552895.m3u8?_t=1797187584002",
-          "kind": "video"
-        },
-        {
-          "label": "HD-3",
-          "url": "https://live05.wecile.app/live/02456966.m3u8?_t=1797187607744",
-          "kind": "video"
-        },
-        {
-          "label": "Premium",
-          "url": "https://wncdnhls-global.losartang.org/p3lwtn_07GejKWYsZgTj5g:1/1797191959/live/vsc-channel-7.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://playback.livetl005.com/live/69aa9525f5ec459ae275b43f.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "napoli-milan-1412",
-      "category": "football",
-      "title": "Napoli vs AC Milan",
-      "home": "Napoli",
-      "away": "AC Milan",
-      "league": "Serie A",
-      "homeLogo": "https://media.api-sports.io/football/teams/492.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/489.png",
-      "poster": "",
-      "startAt": "2026-12-13T19:45:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/16226575.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "VIP",
-          "url": "https://wncdnhls-global.losartang.org/2-0ADLj0iIxy5RvfiiLm0w:1/1797194868/live/vsc-channel-18.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/16226575.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "lyon-marseille-1412",
-      "category": "football",
-      "title": "Lyon vs Marseille",
-      "home": "Lyon",
-      "away": "Marseille",
-      "league": "Ligue 1",
-      "homeLogo": "https://media.api-sports.io/football/teams/80.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/81.png",
-      "poster": "",
-      "startAt": "2026-12-13T19:45:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/07808742.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "VIP",
-          "url": "https://wncdnhls-global.losartang.org/HF9bHlXkhncF8wCCAuKeQA:1/1797194980/live/vsc-channel-19.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/07808742.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "realmadrid-osasuna-1412",
-      "category": "football",
-      "title": "Real Madrid vs Osasuna",
-      "home": "Real Madrid",
-      "away": "Osasuna",
-      "league": "La Liga",
-      "homeLogo": "https://media.api-sports.io/football/teams/541.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/727.png",
-      "poster": "",
-      "startAt": "2026-12-13T20:00:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/78905744.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-2",
-          "url": "https://example.com/realmadrid2.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "VIP",
-          "url": "https://wncdnhls-global.losartang.org/m8z3KQvFXTPL-xOhG_K50g:1/1797195116/live/vsc-channel-6.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/78905744.m3u8",
+      "url": "https://example.com/benfica.m3u8",
       "kind": "video"
     }
   ]
