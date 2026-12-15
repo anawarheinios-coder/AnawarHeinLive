@@ -2,16 +2,16 @@
 window.ANAWAR_CONTENT = {
   "items": [
     {
-      "id": "juventus-monza-1512",
+      "id": "mancity-bradford-1612",
       "category": "football",
-      "title": "Juventus vs Monza",
-      "home": "Juventus",
-      "away": "Monza",
-      "league": "Serie A",
-      "homeLogo": "https://media.api-sports.io/football/teams/496.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/1579.png",
+      "title": "Manchester City vs Bradford City",
+      "home": "Manchester City",
+      "away": "Bradford City",
+      "league": "Carabao Cup",
+      "homeLogo": "https://media.api-sports.io/football/teams/50.png",
+      "awayLogo": "https://tmssl.akamaized.net/images/wappen/head/1027.png",
       "poster": "",
-      "startAt": "2026-12-14T19:45:00.000Z",
+      "startAt": "2026-12-15T20:00:00.000Z",
       "endAt": "",
       "timeZone": "Asia/Yangon",
       "statusMode": "auto",
@@ -20,55 +20,29 @@ window.ANAWAR_CONTENT = {
       "streams": [
         {
           "label": "HD",
-          "url": "https://wncdnhls-global.losartang.org/dCQYOyOzKumhiOMzKgdupw:1/1797280698/live/vsc-channel-7.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://wncdnhls-global.losartang.org/dCQYOyOzKumhiOMzKgdupw:1/1797280698/live/vsc-channel-7.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "hull-tottenham-1512",
-      "category": "football",
-      "title": "Hull City vs Tottenham Hotspur",
-      "home": "Hull City",
-      "away": "Tottenham Hotspur",
-      "league": "Premier League",
-      "homeLogo": "https://media.api-sports.io/football/teams/64.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/47.png",
-      "poster": "",
-      "startAt": "2026-12-14T20:00:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://wncdnhls-global.losartang.org/PgD1B_L__LT5DDmMQ6ZvoA:1/1797281242/live/vsc-channel-6.m3u8",
+          "url": "https://live05.wecile.app/live/08552895.m3u8",
           "kind": "video"
         },
         {
           "label": "HD-2",
-          "url": "https://live05.wecile.app/live/33982309.m3u8",
+          "url": "https://cdn-global.ebaclofen.org/vsc/vsc-thai-tu-lion/index.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://wncdnhls-global.losartang.org/PgD1B_L__LT5DDmMQ6ZvoA:1/1797281242/live/vsc-channel-6.m3u8",
+      "url": "https://live05.wecile.app/live/08552895.m3u8",
       "kind": "video"
     },
     {
-      "id": "espanyol-celta-1512",
+      "id": "zaragoza-barcelona-1612",
       "category": "football",
-      "title": "Espanyol vs Celta Vigo",
-      "home": "Espanyol",
-      "away": "Celta Vigo",
-      "league": "La Liga",
-      "homeLogo": "https://media.api-sports.io/football/teams/540.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/538.png",
+      "title": "Real Zaragoza vs Barcelona",
+      "home": "Real Zaragoza",
+      "away": "Barcelona",
+      "league": "Copa del Rey",
+      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/142.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/529.png",
       "poster": "",
-      "startAt": "2026-12-14T20:00:00.000Z",
+      "startAt": "2026-12-15T20:00:00.000Z",
       "endAt": "",
       "timeZone": "Asia/Yangon",
       "statusMode": "auto",
@@ -77,11 +51,89 @@ window.ANAWAR_CONTENT = {
       "streams": [
         {
           "label": "HD",
-          "url": "https://wncdnhls-global.losartang.org/qcIf1m5vBCzzfNKEArkInQ:1/1797281310/live/vsc-channel-10.m3u8",
+          "url": "https://wncdnhls-global.losartang.org/jsNfGoZi8NW0-RODKarPfg:1/1797367918/live/vsc-channel-18.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://wncdnhls-global.losartang.org/qcIf1m5vBCzzfNKEArkInQ:1/1797281310/live/vsc-channel-10.m3u8",
+      "url": "https://wncdnhls-global.losartang.org/jsNfGoZi8NW0-RODKarPfg:1/1797367918/live/vsc-channel-18.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "antequera-villarreal-1612",
+      "category": "football",
+      "title": "Antequera CF vs Villarreal",
+      "home": "Antequera CF",
+      "away": "Villarreal",
+      "league": "Copa del Rey",
+      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/16022.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/533.png",
+      "poster": "",
+      "startAt": "2026-12-15T20:00:00.000Z",
+      "endAt": "",
+      "timeZone": "Asia/Yangon",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://wncdnhls-global.losartang.org/gg7M46-xYvqSid3dSDO5Wg:1/1797367627/live/vsc-channel-4.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://wncdnhls-global.losartang.org/gg7M46-xYvqSid3dSDO5Wg:1/1797367627/live/vsc-channel-4.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "cartagena-sevilla-1612",
+      "category": "football",
+      "title": "FC Cartagena vs Sevilla",
+      "home": "FC Cartagena",
+      "away": "Sevilla",
+      "league": "Copa del Rey",
+      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/7077.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/536.png",
+      "poster": "",
+      "startAt": "2026-12-15T20:00:00.000Z",
+      "endAt": "",
+      "timeZone": "Asia/Yangon",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://wncdnhls-global.losartang.org/6LB_qna6UDNozLtIMQVWpA:1/1797367764/live/vsc-channel-17.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://wncdnhls-global.losartang.org/6LB_qna6UDNozLtIMQVWpA:1/1797367764/live/vsc-channel-17.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "bologna-palermo-1612",
+      "category": "football",
+      "title": "Bologna vs Palermo",
+      "home": "Bologna",
+      "away": "Palermo",
+      "league": "Coppa Italia",
+      "homeLogo": "https://media.api-sports.io/football/teams/500.png",
+      "awayLogo": "https://tmssl.akamaized.net/images/wappen/head/458.png",
+      "poster": "",
+      "startAt": "2026-12-15T20:00:00.000Z",
+      "endAt": "",
+      "timeZone": "Asia/Yangon",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://wncdnhls-global.losartang.org/cSym-JfXCmMq2Sf-GC653Q:1/1797367994/live/vsc-channel-6.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://wncdnhls-global.losartang.org/cSym-JfXCmMq2Sf-GC653Q:1/1797367994/live/vsc-channel-6.m3u8",
       "kind": "video"
     }
   ]
