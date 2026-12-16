@@ -2,16 +2,16 @@
 window.ANAWAR_CONTENT = {
   "items": [
     {
-      "id": "mancity-bradford-1612",
+      "id": "psg-sundowns-1612",
       "category": "football",
-      "title": "Manchester City vs Bradford City",
-      "home": "Manchester City",
-      "away": "Bradford City",
-      "league": "Carabao Cup",
-      "homeLogo": "https://media.api-sports.io/football/teams/50.png",
-      "awayLogo": "https://tmssl.akamaized.net/images/wappen/head/1027.png",
+      "title": "Paris Saint-Germain vs Mamelodi Sundowns",
+      "home": "Paris Saint-Germain",
+      "away": "Mamelodi Sundowns",
+      "league": "FIFA Intercontinental Cup",
+      "homeLogo": "https://media.api-sports.io/football/teams/85.png",
+      "awayLogo": "https://tmssl.akamaized.net/images/wappen/head/6356.png",
       "poster": "",
-      "startAt": "2026-12-15T20:00:00.000Z",
+      "startAt": "2026-12-16T16:00:00.000Z",
       "endAt": "",
       "timeZone": "Asia/Yangon",
       "statusMode": "auto",
@@ -20,120 +20,422 @@ window.ANAWAR_CONTENT = {
       "streams": [
         {
           "label": "HD",
-          "url": "https://live05.wecile.app/live/08552895.m3u8",
+          "url": "https://wncdnhls-global.losartang.org/xVwre1ShOzv8Ryt_mAmcPw:1/1797439791/live/vsc-channel-7.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://wncdnhls-global.losartang.org/xVwre1ShOzv8Ryt_mAmcPw:1/1797439791/live/vsc-channel-7.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "alfayha-alnassr-1612",
+      "category": "football",
+      "title": "Al Fayha vs Al Nassr",
+      "home": "Al Fayha",
+      "away": "Al Nassr",
+      "league": "Saudi Pro League",
+      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/50531.png",
+      "awayLogo": "https://tmssl.akamaized.net/images/wappen/head/18544.png",
+      "poster": "",
+      "startAt": "2026-12-16T16:00:00.000Z",
+      "endAt": "",
+      "timeZone": "Asia/Yangon",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://wncdnhls-global.losartang.org/GICXVi2sD7uyt7Ig0tpoQw:1/1797440044/live/vsc-channel-18.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://wncdnhls-global.losartang.org/GICXVi2sD7uyt7Ig0tpoQw:1/1797440044/live/vsc-channel-18.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "atromitos-aek-1612",
+      "category": "football",
+      "title": "Atromitos vs AEK Athens",
+      "home": "Atromitos",
+      "away": "AEK Athens",
+      "league": "Super League Greece",
+      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/3060.png",
+      "awayLogo": "https://tmssl.akamaized.net/images/wappen/head/2441.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-16T17:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/aek.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/aek.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "gvvv-feyenoord-1712",
+      "category": "football",
+      "title": "GVVV Veenendaal vs Feyenoord",
+      "home": "GVVV Veenendaal",
+      "away": "Feyenoord",
+      "league": "KNVB Cup",
+      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/19964.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/209.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-16T17:45:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/feyenoord.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/feyenoord.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "castellon-albacete-1712",
+      "category": "football",
+      "title": "CD Castellon vs Albacete",
+      "home": "CD Castellon",
+      "away": "Albacete",
+      "league": "Copa del Rey",
+      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/2502.png",
+      "awayLogo": "https://tmssl.akamaized.net/images/wappen/head/1532.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-16T18:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/castellon.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/castellon.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "girona-alaves-1712",
+      "category": "football",
+      "title": "Girona vs Deportivo Alaves",
+      "home": "Girona",
+      "away": "Deportivo Alaves",
+      "league": "Copa del Rey",
+      "homeLogo": "https://media.api-sports.io/football/teams/547.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/542.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-16T18:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/girona.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/girona.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "reus-sociedad-1712",
+      "category": "football",
+      "title": "Reus FC Reddis vs Real Sociedad",
+      "home": "Reus FC Reddis",
+      "away": "Real Sociedad",
+      "league": "Copa del Rey",
+      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/83848.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/548.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-16T18:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/sociedad.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/sociedad.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "hoek-az-1712",
+      "category": "football",
+      "title": "HSV Hoek vs AZ Alkmaar",
+      "home": "HSV Hoek",
+      "away": "AZ Alkmaar",
+      "league": "KNVB Cup",
+      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/3943.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/201.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-16T19:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/az.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/az.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "palace-sunderland-1712",
+      "category": "football",
+      "title": "Crystal Palace vs Sunderland",
+      "home": "Crystal Palace",
+      "away": "Sunderland",
+      "league": "Carabao Cup",
+      "homeLogo": "https://media.api-sports.io/football/teams/52.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/746.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-16T19:30:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/palace.m3u8",
           "kind": "video"
         },
         {
           "label": "HD-2",
-          "url": "https://cdn-global.ebaclofen.org/vsc/vsc-thai-tu-lion/index.m3u8",
+          "url": "https://example.com/palace2.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://live05.wecile.app/live/08552895.m3u8",
+      "url": "https://example.com/palace.m3u8",
       "kind": "video"
     },
     {
-      "id": "zaragoza-barcelona-1612",
+      "id": "liverpool-bournemouth-1712",
       "category": "football",
-      "title": "Real Zaragoza vs Barcelona",
-      "home": "Real Zaragoza",
-      "away": "Barcelona",
-      "league": "Copa del Rey",
-      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/142.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/529.png",
-      "poster": "",
-      "startAt": "2026-12-15T20:00:00.000Z",
-      "endAt": "",
+      "title": "Liverpool vs Bournemouth",
+      "home": "Liverpool",
+      "away": "Bournemouth",
+      "league": "Carabao Cup",
+      "homeLogo": "https://media.api-sports.io/football/teams/40.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/35.png",
       "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-16T20:00:00.000Z",
+      "endAt": "",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://wncdnhls-global.losartang.org/jsNfGoZi8NW0-RODKarPfg:1/1797367918/live/vsc-channel-18.m3u8",
+          "url": "https://example.com/liverpool.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "HD-2",
+          "url": "https://example.com/liverpool2.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "HD-3",
+          "url": "https://example.com/liverpool3.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "HD-4",
+          "url": "https://example.com/liverpool4.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "HD-5",
+          "url": "https://example.com/liverpool5.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://wncdnhls-global.losartang.org/jsNfGoZi8NW0-RODKarPfg:1/1797367918/live/vsc-channel-18.m3u8",
+      "url": "https://example.com/liverpool.m3u8",
       "kind": "video"
     },
     {
-      "id": "antequera-villarreal-1612",
+      "id": "arosa-atletico-1712",
       "category": "football",
-      "title": "Antequera CF vs Villarreal",
-      "home": "Antequera CF",
-      "away": "Villarreal",
+      "title": "Arosa SC vs Atletico Madrid",
+      "home": "Arosa SC",
+      "away": "Atletico Madrid",
       "league": "Copa del Rey",
-      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/16022.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/533.png",
-      "poster": "",
-      "startAt": "2026-12-15T20:00:00.000Z",
-      "endAt": "",
+      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/20220.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/530.png",
       "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-16T20:00:00.000Z",
+      "endAt": "",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://wncdnhls-global.losartang.org/gg7M46-xYvqSid3dSDO5Wg:1/1797367627/live/vsc-channel-4.m3u8",
+          "url": "https://example.com/atletico.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "HD-2",
+          "url": "https://example.com/atletico2.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://wncdnhls-global.losartang.org/gg7M46-xYvqSid3dSDO5Wg:1/1797367627/live/vsc-channel-4.m3u8",
+      "url": "https://example.com/atletico.m3u8",
       "kind": "video"
     },
     {
-      "id": "cartagena-sevilla-1612",
+      "id": "mirandes-deportivo-1712",
       "category": "football",
-      "title": "FC Cartagena vs Sevilla",
-      "home": "FC Cartagena",
-      "away": "Sevilla",
+      "title": "CD Mirandes vs Deportivo La Coruna",
+      "home": "CD Mirandes",
+      "away": "Deportivo La Coruna",
       "league": "Copa del Rey",
-      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/7077.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/536.png",
-      "poster": "",
-      "startAt": "2026-12-15T20:00:00.000Z",
-      "endAt": "",
+      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/13222.png",
+      "awayLogo": "https://tmssl.akamaized.net/images/wappen/head/897.png",
       "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-16T20:00:00.000Z",
+      "endAt": "",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://wncdnhls-global.losartang.org/6LB_qna6UDNozLtIMQVWpA:1/1797367764/live/vsc-channel-17.m3u8",
+          "url": "https://example.com/deportivo.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://wncdnhls-global.losartang.org/6LB_qna6UDNozLtIMQVWpA:1/1797367764/live/vsc-channel-17.m3u8",
+      "url": "https://example.com/deportivo.m3u8",
       "kind": "video"
     },
     {
-      "id": "bologna-palermo-1612",
+      "id": "majadahonda-osasuna-1712",
       "category": "football",
-      "title": "Bologna vs Palermo",
-      "home": "Bologna",
-      "away": "Palermo",
+      "title": "Rayo Majadahonda vs Osasuna",
+      "home": "Rayo Majadahonda",
+      "away": "Osasuna",
+      "league": "Copa del Rey",
+      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/13702.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/727.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-16T20:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/osasuna.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/osasuna.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "santandreu-valencia-1712",
+      "category": "football",
+      "title": "UE Sant Andreu vs Valencia",
+      "home": "UE Sant Andreu",
+      "away": "Valencia",
+      "league": "Copa del Rey",
+      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/12697.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/532.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-16T20:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/valencia.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/valencia.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "napoli-fiorentina-1712",
+      "category": "football",
+      "title": "Napoli vs Fiorentina",
+      "home": "Napoli",
+      "away": "Fiorentina",
       "league": "Coppa Italia",
-      "homeLogo": "https://media.api-sports.io/football/teams/500.png",
-      "awayLogo": "https://tmssl.akamaized.net/images/wappen/head/458.png",
-      "poster": "",
-      "startAt": "2026-12-15T20:00:00.000Z",
-      "endAt": "",
+      "homeLogo": "https://media.api-sports.io/football/teams/492.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/502.png",
       "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-16T20:00:00.000Z",
+      "endAt": "",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://wncdnhls-global.losartang.org/cSym-JfXCmMq2Sf-GC653Q:1/1797367994/live/vsc-channel-6.m3u8",
+          "url": "https://example.com/napoli.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "HD-2",
+          "url": "https://example.com/napoli2.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://wncdnhls-global.losartang.org/cSym-JfXCmMq2Sf-GC653Q:1/1797367994/live/vsc-channel-6.m3u8",
+      "url": "https://example.com/napoli.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "psv-vitesse-1712",
+      "category": "football",
+      "title": "PSV Eindhoven vs Vitesse",
+      "home": "PSV Eindhoven",
+      "away": "Vitesse",
+      "league": "KNVB Cup",
+      "homeLogo": "https://media.api-sports.io/football/teams/197.png",
+      "awayLogo": "https://tmssl.akamaized.net/images/wappen/head/499.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-16T20:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://example.com/psv.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/psv.m3u8",
       "kind": "video"
     }
   ]
