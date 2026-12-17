@@ -2,125 +2,16 @@
 window.ANAWAR_CONTENT = {
   "items": [
     {
-      "id": "psg-sundowns-1612",
+      "id": "avila-realmadrid-1812",
       "category": "football",
-      "title": "Paris Saint-Germain vs Mamelodi Sundowns",
-      "home": "Paris Saint-Germain",
-      "away": "Mamelodi Sundowns",
-      "league": "FIFA Intercontinental Cup",
-      "homeLogo": "https://media.api-sports.io/football/teams/85.png",
-      "awayLogo": "https://tmssl.akamaized.net/images/wappen/head/6356.png",
-      "poster": "",
-      "startAt": "2026-12-16T16:00:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://wncdnhls-global.losartang.org/xVwre1ShOzv8Ryt_mAmcPw:1/1797439791/live/vsc-channel-7.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://wncdnhls-global.losartang.org/xVwre1ShOzv8Ryt_mAmcPw:1/1797439791/live/vsc-channel-7.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "alfayha-alnassr-1612",
-      "category": "football",
-      "title": "Al Fayha vs Al Nassr",
-      "home": "Al Fayha",
-      "away": "Al Nassr",
-      "league": "Saudi Pro League",
-      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/50531.png",
-      "awayLogo": "https://tmssl.akamaized.net/images/wappen/head/18544.png",
-      "poster": "",
-      "startAt": "2026-12-16T16:00:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://wncdnhls-global.losartang.org/GICXVi2sD7uyt7Ig0tpoQw:1/1797440044/live/vsc-channel-18.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://wncdnhls-global.losartang.org/GICXVi2sD7uyt7Ig0tpoQw:1/1797440044/live/vsc-channel-18.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "palace-sunderland-1712",
-      "category": "football",
-      "title": "Crystal Palace vs Sunderland",
-      "home": "Crystal Palace",
-      "away": "Sunderland",
-      "league": "Carabao Cup",
-      "homeLogo": "https://media.api-sports.io/football/teams/52.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/746.png",
-      "poster": "",
-      "startAt": "2026-12-16T19:30:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://wncdnhls-global.losartang.org/xTYEx9mDeoCRZpQoTQQr4Q:1/1797453081/live/vsc-channel-10.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://wncdnhls-global.losartang.org/xTYEx9mDeoCRZpQoTQQr4Q:1/1797453081/live/vsc-channel-10.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "liverpool-bournemouth-1712",
-      "category": "football",
-      "title": "Liverpool vs Bournemouth",
-      "home": "Liverpool",
-      "away": "Bournemouth",
-      "league": "Carabao Cup",
-      "homeLogo": "https://media.api-sports.io/football/teams/40.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/35.png",
-      "poster": "",
-      "startAt": "2026-12-16T20:00:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/33982309.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-2",
-          "url": "https://wncdnhls-global.losartang.org/zDjg0mnvueRYLEV_I6iM6Q:1/1797455047/live/vsc-channel-6.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/33982309.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "arosa-atletico-1712",
-      "category": "football",
-      "title": "Arosa SC vs Atletico Madrid",
-      "home": "Arosa SC",
-      "away": "Atletico Madrid",
+      "title": "Real Avila vs Real Madrid",
+      "home": "Real Avila",
+      "away": "Real Madrid",
       "league": "Copa del Rey",
-      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/20220.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/530.png",
+      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/6212.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/541.png",
       "poster": "",
-      "startAt": "2026-12-16T20:00:00.000Z",
+      "startAt": "2026-12-17T20:00:00.000Z",
       "endAt": "",
       "timeZone": "Asia/Yangon",
       "statusMode": "auto",
@@ -129,24 +20,24 @@ window.ANAWAR_CONTENT = {
       "streams": [
         {
           "label": "HD",
-          "url": "https://wncdnhls-global.losartang.org/cMLXPDNXcEWCa1p6apKaXA:1/1797455239/live/vsc-channel-7.m3u8",
+          "url": "https://wncdnhls-global.losartang.org/jpIlmfbfJJlLQsXLQ89lMg:1/1797540497/live/vsc-channel-7.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://wncdnhls-global.losartang.org/cMLXPDNXcEWCa1p6apKaXA:1/1797455239/live/vsc-channel-7.m3u8",
+      "url": "https://wncdnhls-global.losartang.org/jpIlmfbfJJlLQsXLQ89lMg:1/1797540497/live/vsc-channel-7.m3u8",
       "kind": "video"
     },
     {
-      "id": "napoli-fiorentina-1712",
+      "id": "fleetwood-everton-1812",
       "category": "football",
-      "title": "Napoli vs Fiorentina",
-      "home": "Napoli",
-      "away": "Fiorentina",
-      "league": "Coppa Italia",
-      "homeLogo": "https://media.api-sports.io/football/teams/492.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/502.png",
+      "title": "Fleetwood Town vs Everton",
+      "home": "Fleetwood Town",
+      "away": "Everton",
+      "league": "Carabao Cup",
+      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/11177.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/45.png",
       "poster": "",
-      "startAt": "2026-12-16T20:00:00.000Z",
+      "startAt": "2026-12-17T20:00:00.000Z",
       "endAt": "",
       "timeZone": "Asia/Yangon",
       "statusMode": "auto",
@@ -155,11 +46,193 @@ window.ANAWAR_CONTENT = {
       "streams": [
         {
           "label": "HD",
-          "url": "https://wncdnhls-global.losartang.org/XtjXr9g8NICDhV6So_OVag:1/1797455190/live/vsc-channel-18.m3u8",
+          "url": "https://wncdnhls-global.losartang.org/BaoAVXIEM4nsNXSxEqNxnw:1/1797540420/live/vsc-channel-18.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://wncdnhls-global.losartang.org/XtjXr9g8NICDhV6So_OVag:1/1797455190/live/vsc-channel-18.m3u8",
+      "url": "https://wncdnhls-global.losartang.org/BaoAVXIEM4nsNXSxEqNxnw:1/1797540420/live/vsc-channel-18.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "panathinaikos-brighton-1812",
+      "category": "football",
+      "title": "Panathinaikos vs Brighton",
+      "home": "Panathinaikos",
+      "away": "Brighton",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/265.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/51.png",
+      "poster": "",
+      "startAt": "2026-12-17T20:00:00.000Z",
+      "endAt": "",
+      "timeZone": "Asia/Yangon",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://broadcaster-station.ebaclofen.org/hls/ch-d11b759062e928f92bd602d06534cd8b.m3u8?token=yQidLqRO6-vnvf-Im0w5cQ&time=1797540286",
+          "kind": "video"
+        }
+      ],
+      "url": "https://broadcaster-station.ebaclofen.org/hls/ch-d11b759062e928f92bd602d06534cd8b.m3u8?token=yQidLqRO6-vnvf-Im0w5cQ&time=1797540286",
+      "kind": "video"
+    },
+    {
+      "id": "ajax-getafe-1812",
+      "category": "football",
+      "title": "Ajax vs Getafe",
+      "home": "Ajax",
+      "away": "Getafe",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://media.api-sports.io/football/teams/194.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/546.png",
+      "poster": "",
+      "startAt": "2026-12-17T20:00:00.000Z",
+      "endAt": "",
+      "timeZone": "Asia/Yangon",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://wncdnhls-global.losartang.org/eWlAex_7GN84gXRxVFgxZw:1/1797540603/live/vsc-channel-10.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://wncdnhls-global.losartang.org/eWlAex_7GN84gXRxVFgxZw:1/1797540603/live/vsc-channel-10.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "monaco-lincoln-1812",
+      "category": "football",
+      "title": "AS Monaco vs Lincoln Red Imps",
+      "home": "AS Monaco",
+      "away": "Lincoln Red Imps",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://media.api-sports.io/football/teams/91.png",
+      "awayLogo": "https://tmssl.akamaized.net/images/wappen/head/38204.png",
+      "poster": "",
+      "startAt": "2026-12-17T20:00:00.000Z",
+      "endAt": "",
+      "timeZone": "Asia/Yangon",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://station1-global.ebaclofen.org/hls/maya-cd00960f2a044aebdbf104a6.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://station1-global.ebaclofen.org/hls/maya-cd00960f2a044aebdbf104a6.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "atalanta-mjallby-1812",
+      "category": "football",
+      "title": "Atalanta vs Mjallby AIF",
+      "home": "Atalanta",
+      "away": "Mjallby AIF",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://media.api-sports.io/football/teams/499.png",
+      "awayLogo": "https://tmssl.akamaized.net/images/wappen/head/2719.png",
+      "poster": "",
+      "startAt": "2026-12-17T20:00:00.000Z",
+      "endAt": "",
+      "timeZone": "Asia/Yangon",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://wncdnhls-global.losartang.org/4VjlqMI24506cqTV1_kbSw:1/1797540791/live/vsc-channel-19.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://wncdnhls-global.losartang.org/4VjlqMI24506cqTV1_kbSw:1/1797540791/live/vsc-channel-19.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "braga-egnatia-1812",
+      "category": "football",
+      "title": "SC Braga vs KF Egnatia",
+      "home": "SC Braga",
+      "away": "KF Egnatia",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/1075.png",
+      "awayLogo": "https://tmssl.akamaized.net/images/wappen/head/27114.png",
+      "poster": "",
+      "startAt": "2026-12-17T20:00:00.000Z",
+      "endAt": "",
+      "timeZone": "Asia/Yangon",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://live05.wecile.app/live/41943555.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://live05.wecile.app/live/41943555.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "redstar-trabzonspor-1812",
+      "category": "football",
+      "title": "Red Star Belgrade vs Trabzonspor",
+      "home": "Red Star Belgrade",
+      "away": "Trabzonspor",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/159.png",
+      "awayLogo": "https://tmssl.akamaized.net/images/wappen/head/449.png",
+      "poster": "",
+      "startAt": "2026-12-17T20:00:00.000Z",
+      "endAt": "",
+      "timeZone": "Asia/Yangon",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://live05.wecile.app/live/97885009.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://live05.wecile.app/live/97885009.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "kauno-freiburg-1812",
+      "category": "football",
+      "title": "Kauno Zalgiris vs SC Freiburg",
+      "home": "Kauno Zalgiris",
+      "away": "SC Freiburg",
+      "league": "UEFA Conference League",
+      "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/40090.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/160.png",
+      "poster": "",
+      "startAt": "2026-12-17T20:00:00.000Z",
+      "endAt": "",
+      "timeZone": "Asia/Yangon",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "HD",
+          "url": "https://live05.wecile.app/live/07808742.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://live05.wecile.app/live/07808742.m3u8",
       "kind": "video"
     }
   ]
