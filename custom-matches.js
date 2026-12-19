@@ -435,30 +435,21 @@ window.ANAWAR_CONTENT = {
       "league": "Serie A",
       "homeLogo": "https://media.api-sports.io/football/teams/497.png",
       "awayLogo": "https://media.api-sports.io/football/teams/496.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-19T19:45:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/juventus.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-2",
-          "url": "https://example.com/juventus2.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-3",
-          "url": "https://example.com/juventus3.m3u8",
+          "url": "https://wncdnhls-global.losartang.org/IMThoqMsr1sUe3T1SVmadA:1/1797712709/live/vsc-channel-7.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/juventus.m3u8",
+      "url": "https://wncdnhls-global.losartang.org/IMThoqMsr1sUe3T1SVmadA:1/1797712709/live/vsc-channel-7.m3u8",
       "kind": "video"
     },
     {
@@ -470,35 +461,21 @@ window.ANAWAR_CONTENT = {
       "league": "La Liga",
       "homeLogo": "https://media.api-sports.io/football/teams/529.png",
       "awayLogo": "https://media.api-sports.io/football/teams/548.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-19T20:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/barcelona.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-2",
-          "url": "https://example.com/barcelona2.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-3",
-          "url": "https://example.com/barcelona3.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-4",
-          "url": "https://example.com/barcelona4.m3u8",
+          "url": "https://wncdnhls-global.losartang.org/DUpzL63sh4R143MjzxDORA:1/1797713113/live/vsc-channel-10.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/barcelona.m3u8",
+      "url": "https://wncdnhls-global.losartang.org/DUpzL63sh4R143MjzxDORA:1/1797713113/live/vsc-channel-10.m3u8",
       "kind": "video"
     },
     {
@@ -510,25 +487,21 @@ window.ANAWAR_CONTENT = {
       "league": "Coupe de France",
       "homeLogo": "https://tmssl.akamaized.net/images/wappen/head/80591.png",
       "awayLogo": "https://media.api-sports.io/football/teams/85.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-19T20:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/psg.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-2",
-          "url": "https://example.com/psg2.m3u8",
+          "url": "https://live05.wecile.app/live/97885009.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/psg.m3u8",
+      "url": "https://live05.wecile.app/live/97885009.m3u8",
       "kind": "video"
     }
   ]
