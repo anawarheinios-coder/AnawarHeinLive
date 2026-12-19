@@ -67,20 +67,21 @@ window.ANAWAR_CONTENT = {
       "league": "Serie A",
       "homeLogo": "https://media.api-sports.io/football/teams/488.png",
       "awayLogo": "https://media.api-sports.io/football/teams/523.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-19T14:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/parma.m3u8",
+          "url": "https://wncdnhls-global.losartang.org/sCSisE3oCFgim9HiPrr8Dw:1/1797692992/live/vsc-channel-2.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/parma.m3u8",
+      "url": "https://wncdnhls-global.losartang.org/sCSisE3oCFgim9HiPrr8Dw:1/1797692992/live/vsc-channel-2.m3u8",
       "kind": "video"
     },
     {
