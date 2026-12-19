@@ -41,20 +41,21 @@ window.ANAWAR_CONTENT = {
       "league": "La Liga",
       "homeLogo": "https://media.api-sports.io/football/teams/536.png",
       "awayLogo": "https://tmssl.akamaized.net/images/wappen/head/630.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-19T13:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/sevilla.m3u8",
+          "url": "https://wncdnhls-global.losartang.org/3OUx-stLXhSrgfF9j-OShQ:1/1797689126/live/vsc-channel-5.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/sevilla.m3u8",
+      "url": "https://wncdnhls-global.losartang.org/3OUx-stLXhSrgfF9j-OShQ:1/1797689126/live/vsc-channel-5.m3u8",
       "kind": "video"
     },
     {
