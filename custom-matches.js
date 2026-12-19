@@ -347,40 +347,31 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://media.api-sports.io/football/teams/40.png",
       "awayLogo": "https://media.api-sports.io/football/teams/47.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-19T17:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/liverpool.m3u8",
+          "url": "https://live05.wecile.app/live/33982309.m3u8",
           "kind": "video"
         },
         {
           "label": "HD-2",
-          "url": "https://example.com/liverpool2.m3u8",
+          "url": "https://live05.wecile.app/live/08552895.m3u8",
           "kind": "video"
         },
         {
           "label": "HD-3",
-          "url": "https://example.com/liverpool3.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-4",
-          "url": "https://example.com/liverpool4.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-5",
-          "url": "https://example.com/liverpool5.m3u8",
+          "url": "https://wncdnhls-global.losartang.org/yNa4uhiOIfBq3XeQl1uhxA:1/1797704722/live/vsc-channel-6.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/liverpool.m3u8",
+      "url": "https://live05.wecile.app/live/33982309.m3u8",
       "kind": "video"
     },
     {
@@ -392,25 +383,21 @@ window.ANAWAR_CONTENT = {
       "league": "Bundesliga",
       "homeLogo": "https://media.api-sports.io/football/teams/173.png",
       "awayLogo": "https://media.api-sports.io/football/teams/165.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-19T17:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/dortmund.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-2",
-          "url": "https://example.com/dortmund2.m3u8",
+          "url": "https://broadcaster-station.ebaclofen.org/hls/ch-021574826d6aee7f37eb71485dd9b226.m3u8?token=J4UThFxvJG12UAwrJUe-jQ&time=1797704848",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/dortmund.m3u8",
+      "url": "https://broadcaster-station.ebaclofen.org/hls/ch-021574826d6aee7f37eb71485dd9b226.m3u8?token=J4UThFxvJG12UAwrJUe-jQ&time=1797704848",
       "kind": "video"
     },
     {
@@ -422,20 +409,21 @@ window.ANAWAR_CONTENT = {
       "league": "La Liga",
       "homeLogo": "https://media.api-sports.io/football/teams/727.png",
       "awayLogo": "https://media.api-sports.io/football/teams/533.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-19T17:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/villarreal.m3u8",
+          "url": "https://broadcaster-station.ebaclofen.org/hls/maya-f26bc0d2d95c8dbaa1e27e52.m3u8?token=cLSMST0UFAnJp2Npr9_OHA&time=1797704925",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/villarreal.m3u8",
+      "url": "https://broadcaster-station.ebaclofen.org/hls/maya-f26bc0d2d95c8dbaa1e27e52.m3u8?token=cLSMST0UFAnJp2Npr9_OHA&time=1797704925",
       "kind": "video"
     },
     {
