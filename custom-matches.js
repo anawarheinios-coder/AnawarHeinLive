@@ -214,6 +214,11 @@ window.ANAWAR_CONTENT = {
           "label": "HD-2",
           "url": "https://live05.wecile.app/live/08552895.m3u8",
           "kind": "video"
+        },
+        {
+          "label": "HD-3",
+          "url": "https://station1-global.ebaclofen.org/hls/ch-eedac8f14803071f70ab72c3d6001d86.m3u8",
+          "kind": "video"
         }
       ],
       "url": "https://live05.wecile.app/live/33982309.m3u8",
@@ -240,6 +245,11 @@ window.ANAWAR_CONTENT = {
           "label": "HD",
           "url": "https://live05.wecile.app/live/78905744.m3u8",
           "kind": "video"
+        },
+        {
+          "label": "HD-2",
+          "url": "https://wncdnhls-global.losartang.org/yE3sC01KZ5UMm5a6ZjL2lg:1/1797695502/live/vsc-channel-6.m3u8",
+          "kind": "video"
         }
       ],
       "url": "https://live05.wecile.app/live/78905744.m3u8",
@@ -265,6 +275,11 @@ window.ANAWAR_CONTENT = {
         {
           "label": "HD",
           "url": "https://live05.wecile.app/live/14830711.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "HD-2",
+          "url": "https://wncdnhls-global.losartang.org/mteaUazE8q8AxCFLpcQljQ:1/1797695625/live/vsc-channel-19.m3u8",
           "kind": "video"
         }
       ],
