@@ -2,63 +2,6 @@
 window.ANAWAR_CONTENT = {
   "items": [
     {
-      "id": "bayern-bremen-1912",
-      "category": "football",
-      "title": "Bayern Munich vs Werder Bremen",
-      "home": "Bayern Munich",
-      "away": "Werder Bremen",
-      "league": "Bundesliga",
-      "homeLogo": "https://media.api-sports.io/football/teams/157.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/162.png",
-      "poster": "",
-      "startAt": "2026-12-18T19:30:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://wncdnhls-global.losartang.org/psTK669wpLD6-C30ABi9jw:1/1797625747/live/vsc-channel-10.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-2",
-          "url": "https://wncdnhls-global.losartang.org/a0M-lfPtjuZ6uW4pRjy8VQ:1/1797625709/live/vsc-channel-10.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://wncdnhls-global.losartang.org/psTK669wpLD6-C30ABi9jw:1/1797625747/live/vsc-channel-10.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "lecce-inter-1912",
-      "category": "football",
-      "title": "Lecce vs Inter Milan",
-      "home": "Lecce",
-      "away": "Inter Milan",
-      "league": "Serie A",
-      "homeLogo": "https://media.api-sports.io/football/teams/867.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/505.png",
-      "poster": "",
-      "startAt": "2026-12-18T19:45:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/78905744.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/78905744.m3u8",
-      "kind": "video"
-    },
-    {
       "id": "brentford-newcastle-1912",
       "category": "football",
       "title": "Brentford vs Newcastle United",
@@ -67,25 +10,26 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://media.api-sports.io/football/teams/55.png",
       "awayLogo": "https://media.api-sports.io/football/teams/34.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-19T12:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/newcastle.m3u8",
+          "url": "https://wncdnhls-global.losartang.org/4kjNHKOTfvLe12kzBo0n7g:1/1797686692/live/vsc-channel-7.m3u8",
           "kind": "video"
         },
         {
           "label": "HD-2",
-          "url": "https://example.com/newcastle2.m3u8",
+          "url": "https://live05.wecile.app/live/33982309.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/newcastle.m3u8",
+      "url": "https://wncdnhls-global.losartang.org/4kjNHKOTfvLe12kzBo0n7g:1/1797686692/live/vsc-channel-7.m3u8",
       "kind": "video"
     },
     {
@@ -278,6 +222,11 @@ window.ANAWAR_CONTENT = {
           "label": "HD-4",
           "url": "https://example.com/mancity4.m3u8",
           "kind": "video"
+        },
+        {
+          "label": "HD-5",
+          "url": "https://example.com/mancity5.m3u8",
+          "kind": "video"
         }
       ],
       "url": "https://example.com/mancity.m3u8",
@@ -387,6 +336,11 @@ window.ANAWAR_CONTENT = {
         {
           "label": "HD-2",
           "url": "https://example.com/milan2.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "HD-3",
+          "url": "https://example.com/milan3.m3u8",
           "kind": "video"
         }
       ],
@@ -557,6 +511,11 @@ window.ANAWAR_CONTENT = {
         {
           "label": "HD-3",
           "url": "https://example.com/barcelona3.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "HD-4",
+          "url": "https://example.com/barcelona4.m3u8",
           "kind": "video"
         }
       ],
