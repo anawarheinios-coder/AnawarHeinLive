@@ -20,7 +20,7 @@ window.ANAWAR_CONTENT = {
       "streams": [
         {
           "label": "HD",
-          "url": "https://td1-station.ebaclofen.org/live/pro2/index.m3u8?token=hqs9rYDS6NxtU4kDO-wCzQ&time=1797778000",
+          "url": "https://playback.livetl004.com/live/69f42e961f739deff81510c0.m3u8",
           "kind": "video"
         },
         {
@@ -29,7 +29,7 @@ window.ANAWAR_CONTENT = {
           "kind": "video"
         }
       ],
-      "url": "https://td1-station.ebaclofen.org/live/pro2/index.m3u8?token=hqs9rYDS6NxtU4kDO-wCzQ&time=1797778000",
+      "url": "https://playback.livetl004.com/live/69f42e961f739deff81510c0.m3u8",
       "kind": "video"
     },
     {
@@ -52,6 +52,11 @@ window.ANAWAR_CONTENT = {
         {
           "label": "HD",
           "url": "https://live05.wecile.app/live/08552895.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "HD-2",
+          "url": "https://playback.livetl005.com/live/6a439a7fb89dded67b208b87.m3u8",
           "kind": "video"
         }
       ],
@@ -77,7 +82,7 @@ window.ANAWAR_CONTENT = {
       "streams": [
         {
           "label": "HD",
-          "url": "https://jn1-station.ebaclofen.org/vsc/vsc-vuong-tu-neil/index.m3u8?token=nVOCvjx-rTJAwvEtPoeOcg&time=1797778144",
+          "url": "https://playback.livetl004.com/live/69be75e0a0a45974afb67776.m3u8",
           "kind": "video"
         },
         {
@@ -86,7 +91,7 @@ window.ANAWAR_CONTENT = {
           "kind": "video"
         }
       ],
-      "url": "https://jn1-station.ebaclofen.org/vsc/vsc-vuong-tu-neil/index.m3u8?token=nVOCvjx-rTJAwvEtPoeOcg&time=1797778144",
+      "url": "https://playback.livetl004.com/live/69be75e0a0a45974afb67776.m3u8",
       "kind": "video"
     },
     {
@@ -401,25 +406,21 @@ window.ANAWAR_CONTENT = {
       "league": "Bundesliga",
       "homeLogo": "https://media.api-sports.io/football/teams/160.png",
       "awayLogo": "https://media.api-sports.io/football/teams/172.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-20T14:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/freiburg.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-2",
-          "url": "https://example.com/freiburg2.m3u8",
+          "url": "https://live05.wecile.app/live/75748097.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/freiburg.m3u8",
+      "url": "https://live05.wecile.app/live/75748097.m3u8",
       "kind": "video"
     },
     {
