@@ -103,40 +103,41 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://media.api-sports.io/football/teams/42.png",
       "awayLogo": "https://media.api-sports.io/football/teams/33.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-20T16:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/arsenal.m3u8",
+          "url": "https://live05.wecile.app/live/33982309.m3u8",
           "kind": "video"
         },
         {
           "label": "HD-2",
-          "url": "https://example.com/arsenal2.m3u8",
+          "url": "https://live05.wecile.app/live/08552895.m3u8",
           "kind": "video"
         },
         {
           "label": "HD-3",
-          "url": "https://example.com/arsenal3.m3u8",
+          "url": "https://live05.wecile.app/live/07428422.m3u8",
           "kind": "video"
         },
         {
           "label": "HD-4",
-          "url": "https://example.com/arsenal4.m3u8",
+          "url": "https://playback.livetl004.com/live/69aa9525f5ec459ae275b43f.m3u8",
           "kind": "video"
         },
         {
           "label": "HD-5",
-          "url": "https://example.com/arsenal5.m3u8",
+          "url": "https://playback.livetl004.com/live/6a2a59b347bbddd62a8dc4e4.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/arsenal.m3u8",
+      "url": "https://live05.wecile.app/live/33982309.m3u8",
       "kind": "video"
     },
     {
@@ -555,25 +556,21 @@ window.ANAWAR_CONTENT = {
       "league": "Saudi Super Cup",
       "homeLogo": "https://media.api-sports.io/football/teams/250.png",
       "awayLogo": "https://media.api-sports.io/football/teams/2934.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-20T16:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/alnassr.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-2",
-          "url": "https://example.com/alnassr2.m3u8",
+          "url": "https://live05.wecile.app/live/41943555.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/alnassr.m3u8",
+      "url": "https://live05.wecile.app/live/41943555.m3u8",
       "kind": "video"
     }
   ]
