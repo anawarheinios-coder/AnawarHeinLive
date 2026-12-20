@@ -10,25 +10,26 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://media.api-sports.io/football/teams/51.png",
       "awayLogo": "https://media.api-sports.io/football/teams/57.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-20T14:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/brighton.m3u8",
+          "url": "https://td1-station.ebaclofen.org/live/pro2/index.m3u8?token=hqs9rYDS6NxtU4kDO-wCzQ&time=1797778000",
           "kind": "video"
         },
         {
           "label": "HD-2",
-          "url": "https://example.com/brighton2.m3u8",
+          "url": "https://live05.wecile.app/live/33982309.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/brighton.m3u8",
+      "url": "https://td1-station.ebaclofen.org/live/pro2/index.m3u8?token=hqs9rYDS6NxtU4kDO-wCzQ&time=1797778000",
       "kind": "video"
     },
     {
@@ -40,25 +41,21 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://media.api-sports.io/football/teams/65.png",
       "awayLogo": "https://media.api-sports.io/football/teams/45.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-20T14:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/forest.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "HD-2",
-          "url": "https://example.com/forest2.m3u8",
+          "url": "https://live05.wecile.app/live/08552895.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/forest.m3u8",
+      "url": "https://live05.wecile.app/live/08552895.m3u8",
       "kind": "video"
     },
     {
@@ -70,25 +67,26 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://media.api-sports.io/football/teams/746.png",
       "awayLogo": "https://media.api-sports.io/football/teams/52.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-20T14:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/sunderland.m3u8",
+          "url": "https://jn1-station.ebaclofen.org/vsc/vsc-vuong-tu-neil/index.m3u8?token=nVOCvjx-rTJAwvEtPoeOcg&time=1797778144",
           "kind": "video"
         },
         {
           "label": "HD-2",
-          "url": "https://example.com/sunderland2.m3u8",
+          "url": "https://live05.wecile.app/live/07428422.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/sunderland.m3u8",
+      "url": "https://jn1-station.ebaclofen.org/vsc/vsc-vuong-tu-neil/index.m3u8?token=nVOCvjx-rTJAwvEtPoeOcg&time=1797778144",
       "kind": "video"
     },
     {
@@ -286,20 +284,21 @@ window.ANAWAR_CONTENT = {
       "league": "Serie A",
       "homeLogo": "https://media.api-sports.io/football/teams/503.png",
       "awayLogo": "https://media.api-sports.io/football/teams/490.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-20T14:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/torino.m3u8",
+          "url": "https://live05.wecile.app/live/16226575.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/torino.m3u8",
+      "url": "https://live05.wecile.app/live/16226575.m3u8",
       "kind": "video"
     },
     {
@@ -311,20 +310,21 @@ window.ANAWAR_CONTENT = {
       "league": "Serie A",
       "homeLogo": "https://media.api-sports.io/football/teams/517.png",
       "awayLogo": "https://media.api-sports.io/football/teams/1579.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-20T14:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://example.com/venezia.m3u8",
+          "url": "https://live05.wecile.app/live/78905744.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/venezia.m3u8",
+      "url": "https://live05.wecile.app/live/78905744.m3u8",
       "kind": "video"
     },
     {
