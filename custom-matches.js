@@ -2,60 +2,33 @@
 window.ANAWAR_CONTENT = {
   "items": [
     {
-      "id": "chelsea-astonvilla-2212",
+      "id": "inter-milan-lazio-2312",
       "category": "football",
-      "title": "Chelsea vs Aston Villa",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "league": "Premier League",
-      "homeLogo": "https://media.api-sports.io/football/teams/49.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/66.png",
-      "poster": "",
-      "startAt": "2026-12-21T19:30:00.000Z",
-      "endAt": "",
+      "title": "Inter Milan vs Lazio",
+      "home": "Inter Milan",
+      "away": "Lazio",
+      "league": "Serie A",
+      "homeLogo": "https://media.api-sports.io/football/teams/505.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/487.png",
       "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-22T20:00:00.000Z",
+      "endAt": "",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "HD",
-          "url": "https://live05.wecile.app/live/33982309.m3u8",
+          "url": "https://live05.wecile.app/live/08552895.m3u8",
           "kind": "video"
         },
         {
-          "label": "HD-2",
-          "url": "https://live05.wecile.app/live/08552895.m3u8",
+          "label": "Backup",
+          "url": "https://live05.yefpwmc.app/live/08552895_tsc.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://live05.wecile.app/live/33982309.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "athletic-bilbao-real-betis-2212",
-      "category": "football",
-      "title": "Athletic Bilbao vs Real Betis",
-      "home": "Athletic Bilbao",
-      "away": "Real Betis",
-      "league": "La Liga",
-      "homeLogo": "https://media.api-sports.io/football/teams/531.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/543.png",
-      "poster": "",
-      "startAt": "2026-12-21T20:30:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/07428422.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.wecile.app/live/07428422.m3u8",
+      "url": "https://live05.wecile.app/live/08552895.m3u8",
       "kind": "video"
     }
   ]
