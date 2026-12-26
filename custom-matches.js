@@ -145,30 +145,31 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://media.api-sports.io/football/teams/64.png",
       "awayLogo": "https://media.api-sports.io/football/teams/40.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-26T17:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "Server 1",
-          "url": "https://example.com/hull-vs-liverpool.m3u8",
+          "url": "https://live05.wecile.app/live/33982309.m3u8?_t=1798305249828",
           "kind": "video"
         },
         {
           "label": "Server 2",
-          "url": "https://backup.example.com/hull-vs-liverpool.m3u8",
+          "url": "https://live05.wecile.app/live/33982309.m3u8?_t=1798305297786",
           "kind": "video"
         },
         {
           "label": "Server 3",
-          "url": "https://alt.example.com/hull-vs-liverpool.m3u8",
+          "url": "https://live05.wecile.app/live/07428422.m3u8?_t=1798305318903",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/hull-vs-liverpool.m3u8",
+      "url": "https://live05.wecile.app/live/33982309.m3u8?_t=1798305249828",
       "kind": "video"
     },
     {
