@@ -181,30 +181,26 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://media.api-sports.io/football/teams/34.png",
       "awayLogo": "https://media.api-sports.io/football/teams/50.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-26T20:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "Server 1",
-          "url": "https://example.com/newcastle-vs-man-city.m3u8",
+          "url": "https://live05.wecile.app/live/79665343.m3u8?_t=1798313521502",
           "kind": "video"
         },
         {
           "label": "Server 2",
-          "url": "https://backup.example.com/newcastle-vs-man-city.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "Server 3",
-          "url": "https://alt.example.com/newcastle-vs-man-city.m3u8",
+          "url": "https://live05.wecile.app/live/08552895.m3u8?_t=1798313619629",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/newcastle-vs-man-city.m3u8",
+      "url": "https://live05.wecile.app/live/79665343.m3u8?_t=1798313521502",
       "kind": "video"
     }
   ]
