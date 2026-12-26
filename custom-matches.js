@@ -41,30 +41,21 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://media.api-sports.io/football/teams/45.png",
       "awayLogo": "https://media.api-sports.io/football/teams/746.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-26T15:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "Server 1",
-          "url": "https://example.com/everton-vs-sunderland.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "Server 2",
-          "url": "https://backup.example.com/everton-vs-sunderland.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "Server 3",
-          "url": "https://alt.example.com/everton-vs-sunderland.m3u8",
+          "url": "https://live05.wecile.app/live/07428422.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/everton-vs-sunderland.m3u8",
+      "url": "https://live05.wecile.app/live/07428422.m3u8",
       "kind": "video"
     },
     {
@@ -76,30 +67,21 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://media.api-sports.io/football/teams/36.png",
       "awayLogo": "https://media.api-sports.io/football/teams/51.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-26T15:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "Server 1",
-          "url": "https://example.com/fulham-vs-brighton.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "Server 2",
-          "url": "https://backup.example.com/fulham-vs-brighton.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "Server 3",
-          "url": "https://alt.example.com/fulham-vs-brighton.m3u8",
+          "url": "https://live05.wecile.app/live/08552895.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/fulham-vs-brighton.m3u8",
+      "url": "https://live05.wecile.app/live/08552895.m3u8",
       "kind": "video"
     },
     {
@@ -111,30 +93,21 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://media.api-sports.io/football/teams/57.png",
       "awayLogo": "https://media.api-sports.io/football/teams/55.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-26T15:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "Server 1",
-          "url": "https://example.com/ipswich-vs-brentford.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "Server 2",
-          "url": "https://backup.example.com/ipswich-vs-brentford.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "Server 3",
-          "url": "https://alt.example.com/ipswich-vs-brentford.m3u8",
+          "url": "https://live05.wecile.app/live/79665343.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/ipswich-vs-brentford.m3u8",
+      "url": "https://live05.wecile.app/live/79665343.m3u8",
       "kind": "video"
     },
     {
@@ -146,30 +119,21 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://media.api-sports.io/football/teams/47.png",
       "awayLogo": "https://media.api-sports.io/football/teams/35.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-26T15:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "Server 1",
-          "url": "https://example.com/tottenham-vs-bournemouth.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "Server 2",
-          "url": "https://backup.example.com/tottenham-vs-bournemouth.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "Server 3",
-          "url": "https://alt.example.com/tottenham-vs-bournemouth.m3u8",
+          "url": "https://live05.wecile.app/live/33982309.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/tottenham-vs-bournemouth.m3u8",
+      "url": "https://live05.wecile.app/live/33982309.m3u8",
       "kind": "video"
     },
     {
