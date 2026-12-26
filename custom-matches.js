@@ -2,33 +2,244 @@
 window.ANAWAR_CONTENT = {
   "items": [
     {
-      "id": "inter-milan-lazio-2312",
+      "id": "aston-villa-leeds-2612",
       "category": "football",
-      "title": "Inter Milan vs Lazio",
-      "home": "Inter Milan",
-      "away": "Lazio",
-      "league": "Serie A",
-      "homeLogo": "https://media.api-sports.io/football/teams/505.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/487.png",
+      "title": "Aston Villa vs Leeds United",
+      "home": "Aston Villa",
+      "away": "Leeds United",
+      "league": "Premier League",
+      "homeLogo": "https://media.api-sports.io/football/teams/66.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/63.png",
+      "poster": "",
+      "startAt": "2026-12-26T12:30:00.000Z",
+      "endAt": "",
       "timeZone": "Asia/Yangon",
-      "startAt": "2026-12-22T20:00:00.000Z",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "Server 1",
+          "url": "https://live05.wecile.app/live/33982309.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "Server 2",
+          "url": "https://live05.gdidnxi.app/live/08552895.m3u8?_t=1798287751084",
+          "kind": "video"
+        }
+      ],
+      "url": "https://live05.wecile.app/live/33982309.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "everton-sunderland-2612",
+      "category": "football",
+      "title": "Everton vs Sunderland",
+      "home": "Everton",
+      "away": "Sunderland",
+      "league": "Premier League",
+      "homeLogo": "https://media.api-sports.io/football/teams/45.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/746.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-26T15:00:00.000Z",
       "endAt": "",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
-          "label": "HD",
-          "url": "https://live05.wecile.app/live/08552895.m3u8",
+          "label": "Server 1",
+          "url": "https://example.com/everton-vs-sunderland.m3u8",
           "kind": "video"
         },
         {
-          "label": "Backup",
-          "url": "https://live05.yefpwmc.app/live/08552895_tsc.m3u8",
+          "label": "Server 2",
+          "url": "https://backup.example.com/everton-vs-sunderland.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "Server 3",
+          "url": "https://alt.example.com/everton-vs-sunderland.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://live05.wecile.app/live/08552895.m3u8",
+      "url": "https://example.com/everton-vs-sunderland.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "fulham-brighton-2612",
+      "category": "football",
+      "title": "Fulham vs Brighton",
+      "home": "Fulham",
+      "away": "Brighton",
+      "league": "Premier League",
+      "homeLogo": "https://media.api-sports.io/football/teams/36.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/51.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-26T15:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "Server 1",
+          "url": "https://example.com/fulham-vs-brighton.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "Server 2",
+          "url": "https://backup.example.com/fulham-vs-brighton.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "Server 3",
+          "url": "https://alt.example.com/fulham-vs-brighton.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/fulham-vs-brighton.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "ipswich-brentford-2612",
+      "category": "football",
+      "title": "Ipswich Town vs Brentford",
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "league": "Premier League",
+      "homeLogo": "https://media.api-sports.io/football/teams/57.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/55.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-26T15:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "Server 1",
+          "url": "https://example.com/ipswich-vs-brentford.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "Server 2",
+          "url": "https://backup.example.com/ipswich-vs-brentford.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "Server 3",
+          "url": "https://alt.example.com/ipswich-vs-brentford.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/ipswich-vs-brentford.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "tottenham-bournemouth-2612",
+      "category": "football",
+      "title": "Tottenham vs Bournemouth",
+      "home": "Tottenham",
+      "away": "Bournemouth",
+      "league": "Premier League",
+      "homeLogo": "https://media.api-sports.io/football/teams/47.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/35.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-26T15:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "Server 1",
+          "url": "https://example.com/tottenham-vs-bournemouth.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "Server 2",
+          "url": "https://backup.example.com/tottenham-vs-bournemouth.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "Server 3",
+          "url": "https://alt.example.com/tottenham-vs-bournemouth.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/tottenham-vs-bournemouth.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "hull-liverpool-2612",
+      "category": "football",
+      "title": "Hull City vs Liverpool",
+      "home": "Hull City",
+      "away": "Liverpool",
+      "league": "Premier League",
+      "homeLogo": "https://media.api-sports.io/football/teams/64.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/40.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-26T17:30:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "Server 1",
+          "url": "https://example.com/hull-vs-liverpool.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "Server 2",
+          "url": "https://backup.example.com/hull-vs-liverpool.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "Server 3",
+          "url": "https://alt.example.com/hull-vs-liverpool.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/hull-vs-liverpool.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "newcastle-man-city-2612",
+      "category": "football",
+      "title": "Newcastle United vs Manchester City",
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "league": "Premier League",
+      "homeLogo": "https://media.api-sports.io/football/teams/34.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/50.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-26T20:00:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "Server 1",
+          "url": "https://example.com/newcastle-vs-man-city.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "Server 2",
+          "url": "https://backup.example.com/newcastle-vs-man-city.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "Server 3",
+          "url": "https://alt.example.com/newcastle-vs-man-city.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/newcastle-vs-man-city.m3u8",
       "kind": "video"
     }
   ]
