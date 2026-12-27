@@ -41,30 +41,26 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://media.api-sports.io/football/teams/33.png",
       "awayLogo": "https://media.api-sports.io/football/teams/65.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-27T16:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "Server 1",
-          "url": "https://example.com/man-utd-forest.m3u8",
+          "url": "https://live05.gdidnxi.app/live/99121525_tsc.m3u8",
           "kind": "video"
         },
         {
           "label": "Server 2",
-          "url": "https://backup.example.com/man-utd-forest.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "Server 3",
-          "url": "https://alt.example.com/man-utd-forest.m3u8",
+          "url": "https://playback.livetl004.com/live/6a0c7c4b1ae4d6db02433c48.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/man-utd-forest.m3u8",
+      "url": "https://live05.gdidnxi.app/live/99121525_tsc.m3u8",
       "kind": "video"
     },
     {
