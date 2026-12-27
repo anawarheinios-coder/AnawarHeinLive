@@ -89,6 +89,11 @@ window.ANAWAR_CONTENT = {
           "label": "Server 2",
           "url": "https://live05.wecile.app/live/07428422.m3u8?_t=1798396602926",
           "kind": "video"
+        },
+        {
+          "label": "Server 3",
+          "url": "https://playback.livetl004.com/live/69f42e961f739deff81510c0.m3u8",
+          "kind": "video"
         }
       ],
       "url": "https://live05.gdidnxi.app/live/33982309.m3u8?_t=1798396536275",
