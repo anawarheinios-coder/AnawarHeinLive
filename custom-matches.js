@@ -2,16 +2,16 @@
 window.ANAWAR_CONTENT = {
   "items": [
     {
-      "id": "coventry-chelsea-2712",
+      "id": "coventry-brentford-3112",
       "category": "football",
-      "title": "Coventry City vs Chelsea",
+      "title": "Coventry City vs Brentford",
       "home": "Coventry City",
-      "away": "Chelsea",
+      "away": "Brentford",
       "league": "Premier League",
       "homeLogo": "https://media.api-sports.io/football/teams/134.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/49.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/55.png",
       "poster": "",
-      "startAt": "2026-12-27T14:00:00.000Z",
+      "startAt": "2026-12-30T19:30:00.000Z",
       "endAt": "",
       "timeZone": "Asia/Yangon",
       "statusMode": "auto",
@@ -20,60 +20,29 @@ window.ANAWAR_CONTENT = {
       "streams": [
         {
           "label": "Server 1",
-          "url": "https://live05.gdidnxi.app/live/33982309.m3u8?_t=1798379114769",
+          "url": "https://live05.wecile.app/live/88508431.m3u8?_t=1798658855667",
           "kind": "video"
         },
         {
           "label": "Server 2",
-          "url": "https://live05.wecile.app/live/08552895.m3u8?_t=1798379199444",
+          "url": "https://live05.gdidnxi.app/live/88508431.m3u8?_t=1798658908636",
           "kind": "video"
         }
       ],
-      "url": "https://live05.gdidnxi.app/live/33982309.m3u8?_t=1798379114769",
+      "url": "https://live05.wecile.app/live/88508431.m3u8?_t=1798658855667",
       "kind": "video"
     },
     {
-      "id": "man-utd-forest-2712",
+      "id": "crystal-palace-bournemouth-3112",
       "category": "football",
-      "title": "Manchester United vs Nottingham Forest",
-      "home": "Manchester United",
-      "away": "Nottingham Forest",
-      "league": "Premier League",
-      "homeLogo": "https://media.api-sports.io/football/teams/33.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/65.png",
-      "poster": "",
-      "startAt": "2026-12-27T16:30:00.000Z",
-      "endAt": "",
-      "timeZone": "Asia/Yangon",
-      "statusMode": "auto",
-      "homeScore": "",
-      "awayScore": "",
-      "streams": [
-        {
-          "label": "Server 1",
-          "url": "https://live05.gdidnxi.app/live/99121525_tsc.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "Server 2",
-          "url": "https://playback.livetl004.com/live/6a0c7c4b1ae4d6db02433c48.m3u8",
-          "kind": "video"
-        }
-      ],
-      "url": "https://live05.gdidnxi.app/live/99121525_tsc.m3u8",
-      "kind": "video"
-    },
-    {
-      "id": "crystal-palace-arsenal-2712",
-      "category": "football",
-      "title": "Crystal Palace vs Arsenal",
+      "title": "Crystal Palace vs Bournemouth",
       "home": "Crystal Palace",
-      "away": "Arsenal",
+      "away": "Bournemouth",
       "league": "Premier League",
       "homeLogo": "https://media.api-sports.io/football/teams/52.png",
-      "awayLogo": "https://media.api-sports.io/football/teams/42.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/35.png",
       "poster": "",
-      "startAt": "2026-12-27T19:00:00.000Z",
+      "startAt": "2026-12-30T19:30:00.000Z",
       "endAt": "",
       "timeZone": "Asia/Yangon",
       "statusMode": "auto",
@@ -82,21 +51,179 @@ window.ANAWAR_CONTENT = {
       "streams": [
         {
           "label": "Server 1",
-          "url": "https://live05.gdidnxi.app/live/33982309.m3u8?_t=1798396536275",
+          "url": "https://live05.gdidnxi.app/live/97885009.m3u8?_t=1798658732972",
           "kind": "video"
         },
         {
           "label": "Server 2",
-          "url": "https://live05.wecile.app/live/07428422.m3u8?_t=1798396602926",
+          "url": "https://live05.wecile.app/live/97885009.m3u8?_t=1798658776610",
+          "kind": "video"
+        }
+      ],
+      "url": "https://live05.gdidnxi.app/live/97885009.m3u8?_t=1798658732972",
+      "kind": "video"
+    },
+    {
+      "id": "fulham-arsenal-3112",
+      "category": "football",
+      "title": "Fulham vs Arsenal",
+      "home": "Fulham",
+      "away": "Arsenal",
+      "league": "Premier League",
+      "homeLogo": "https://media.api-sports.io/football/teams/36.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/42.png",
+      "poster": "",
+      "startAt": "2026-12-30T19:30:00.000Z",
+      "endAt": "",
+      "timeZone": "Asia/Yangon",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "Server 1",
+          "url": "https://live05.gdidnxi.app/live/07428422.m3u8?_t=1798658337003",
+          "kind": "video"
+        },
+        {
+          "label": "Server 2",
+          "url": "https://live05.wecile.app/live/07428422.m3u8?_t=1798658405114",
+          "kind": "video"
+        }
+      ],
+      "url": "https://live05.gdidnxi.app/live/07428422.m3u8?_t=1798658337003",
+      "kind": "video"
+    },
+    {
+      "id": "newcastle-nottingham-3112",
+      "category": "football",
+      "title": "Newcastle United vs Nottingham Forest",
+      "home": "Newcastle United",
+      "away": "Nottingham Forest",
+      "league": "Premier League",
+      "homeLogo": "https://media.api-sports.io/football/teams/34.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/65.png",
+      "poster": "",
+      "startAt": "2026-12-30T19:30:00.000Z",
+      "endAt": "",
+      "timeZone": "Asia/Yangon",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "Server 1",
+          "url": "https://live05.gdidnxi.app/live/14707124.m3u8?_t=1798658524260",
+          "kind": "video"
+        },
+        {
+          "label": "Server 2",
+          "url": "https://live05.wecile.app/live/14707124.m3u8?_t=1798658576305",
+          "kind": "video"
+        }
+      ],
+      "url": "https://live05.gdidnxi.app/live/14707124.m3u8?_t=1798658524260",
+      "kind": "video"
+    },
+    {
+      "id": "man-utd-sunderland-3112",
+      "category": "football",
+      "title": "Manchester United vs Sunderland",
+      "home": "Manchester United",
+      "away": "Sunderland",
+      "league": "Premier League",
+      "homeLogo": "https://media.api-sports.io/football/teams/33.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/746.png",
+      "poster": "",
+      "startAt": "2026-12-30T19:30:00.000Z",
+      "endAt": "",
+      "timeZone": "Asia/Yangon",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "Server 1",
+          "url": "https://live05.gdidnxi.app/live/08552895.m3u8?_t=1798658104103",
+          "kind": "video"
+        },
+        {
+          "label": "Server 2",
+          "url": "https://live05.wecile.app/live/08552895.m3u8?_t=1798658203912",
+          "kind": "video"
+        }
+      ],
+      "url": "https://live05.gdidnxi.app/live/08552895.m3u8?_t=1798658104103",
+      "kind": "video"
+    },
+    {
+      "id": "aston-villa-liverpool-3112",
+      "category": "football",
+      "title": "Aston Villa vs Liverpool",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "league": "Premier League",
+      "homeLogo": "https://media.api-sports.io/football/teams/66.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/40.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-30T20:15:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "Server 1",
+          "url": "https://example.com/villa-liverpool.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "Server 2",
+          "url": "https://backup.example.com/villa-liverpool.m3u8",
           "kind": "video"
         },
         {
           "label": "Server 3",
-          "url": "https://playback.livetl004.com/live/69f42e961f739deff81510c0.m3u8",
+          "url": "https://alt.example.com/villa-liverpool.m3u8",
           "kind": "video"
         }
       ],
-      "url": "https://live05.gdidnxi.app/live/33982309.m3u8?_t=1798396536275",
+      "url": "https://example.com/villa-liverpool.m3u8",
+      "kind": "video"
+    },
+    {
+      "id": "ipswich-chelsea-3112",
+      "category": "football",
+      "title": "Ipswich Town vs Chelsea",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "league": "Premier League",
+      "homeLogo": "https://media.api-sports.io/football/teams/57.png",
+      "awayLogo": "https://media.api-sports.io/football/teams/49.png",
+      "timeZone": "Asia/Yangon",
+      "startAt": "2026-12-30T20:15:00.000Z",
+      "endAt": "",
+      "statusMode": "auto",
+      "homeScore": "",
+      "awayScore": "",
+      "streams": [
+        {
+          "label": "Server 1",
+          "url": "https://example.com/ipswich-chelsea.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "Server 2",
+          "url": "https://backup.example.com/ipswich-chelsea.m3u8",
+          "kind": "video"
+        },
+        {
+          "label": "Server 3",
+          "url": "https://alt.example.com/ipswich-chelsea.m3u8",
+          "kind": "video"
+        }
+      ],
+      "url": "https://example.com/ipswich-chelsea.m3u8",
       "kind": "video"
     }
   ]
