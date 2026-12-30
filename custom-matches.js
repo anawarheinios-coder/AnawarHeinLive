@@ -165,30 +165,26 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://media.api-sports.io/football/teams/66.png",
       "awayLogo": "https://media.api-sports.io/football/teams/40.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-30T20:15:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "Server 1",
-          "url": "https://example.com/villa-liverpool.m3u8",
+          "url": "https://live05.wecile.app/live/79665343.m3u8?_t=1798661309449",
           "kind": "video"
         },
         {
           "label": "Server 2",
-          "url": "https://backup.example.com/villa-liverpool.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "Server 3",
-          "url": "https://alt.example.com/villa-liverpool.m3u8",
+          "url": "https://live05.gdidnxi.app/live/79665343.m3u8?_t=1798661368499",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/villa-liverpool.m3u8",
+      "url": "https://live05.wecile.app/live/79665343.m3u8?_t=1798661309449",
       "kind": "video"
     },
     {
@@ -200,30 +196,26 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://media.api-sports.io/football/teams/57.png",
       "awayLogo": "https://media.api-sports.io/football/teams/49.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2026-12-30T20:15:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "Server 1",
-          "url": "https://example.com/ipswich-chelsea.m3u8",
+          "url": "https://live05.wecile.app/live/16226575.m3u8?_t=1798661437804",
           "kind": "video"
         },
         {
           "label": "Server 2",
-          "url": "https://backup.example.com/ipswich-chelsea.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "Server 3",
-          "url": "https://alt.example.com/ipswich-chelsea.m3u8",
+          "url": "https://live05.gdidnxi.app/live/16226575.m3u8?_t=1798661504177",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/ipswich-chelsea.m3u8",
+      "url": "https://live05.wecile.app/live/16226575.m3u8?_t=1798661437804",
       "kind": "video"
     }
   ]
