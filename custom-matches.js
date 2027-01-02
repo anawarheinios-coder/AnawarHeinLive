@@ -45,30 +45,31 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://media.api-sports.io/football/teams/42.png",
       "awayLogo": "https://media.api-sports.io/football/teams/57.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2027-01-02T15:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "Server 1",
-          "url": "https://example.com/arsenal-ipswich.m3u8",
+          "url": "https://live05.gdidnxi.app/live/08552895.m3u8?_t=1798900979820",
           "kind": "video"
         },
         {
           "label": "Server 2",
-          "url": "https://backup.example.com/arsenal-ipswich.m3u8",
+          "url": "https://live05.wecile.app/live/08552895.m3u8?_t=1798901033744",
           "kind": "video"
         },
         {
           "label": "Server 3",
-          "url": "https://alt.example.com/arsenal-ipswich.m3u8",
+          "url": "https://live05.gdidnxi.app/live/33982309.m3u8?_t=1798901134052",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/arsenal-ipswich.m3u8",
+      "url": "https://live05.gdidnxi.app/live/08552895.m3u8?_t=1798900979820",
       "kind": "video"
     },
     {
@@ -80,30 +81,26 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://media.api-sports.io/football/teams/55.png",
       "awayLogo": "https://media.api-sports.io/football/teams/52.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2027-01-02T15:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "Server 1",
-          "url": "https://example.com/brentford-palace.m3u8",
+          "url": "https://live05.wecile.app/live/75915087.m3u8?_t=1798901224289",
           "kind": "video"
         },
         {
           "label": "Server 2",
-          "url": "https://backup.example.com/brentford-palace.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "Server 3",
-          "url": "https://alt.example.com/brentford-palace.m3u8",
+          "url": "https://live05.gdidnxi.app/live/75915087.m3u8?_t=1798901266561",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/brentford-palace.m3u8",
+      "url": "https://live05.wecile.app/live/75915087.m3u8?_t=1798901224289",
       "kind": "video"
     },
     {
@@ -115,30 +112,26 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://media.api-sports.io/football/teams/40.png",
       "awayLogo": "https://media.api-sports.io/football/teams/134.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2027-01-02T15:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "Server 1",
-          "url": "https://example.com/liverpool-coventry.m3u8",
+          "url": "https://live05.wecile.app/live/79665343.m3u8?_t=1798901300043",
           "kind": "video"
         },
         {
           "label": "Server 2",
-          "url": "https://backup.example.com/liverpool-coventry.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "Server 3",
-          "url": "https://alt.example.com/liverpool-coventry.m3u8",
+          "url": "https://live05.gdidnxi.app/live/79665343.m3u8?_t=1798901350336",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/liverpool-coventry.m3u8",
+      "url": "https://live05.wecile.app/live/79665343.m3u8?_t=1798901300043",
       "kind": "video"
     },
     {
@@ -150,30 +143,26 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://media.api-sports.io/football/teams/65.png",
       "awayLogo": "https://media.api-sports.io/football/teams/36.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2027-01-02T15:00:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "Server 1",
-          "url": "https://example.com/forest-fulham.m3u8",
+          "url": "https://live05.wecile.app/live/07428422.m3u8?_t=1798901378639",
           "kind": "video"
         },
         {
           "label": "Server 2",
-          "url": "https://backup.example.com/forest-fulham.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "Server 3",
-          "url": "https://alt.example.com/forest-fulham.m3u8",
+          "url": "https://live05.gdidnxi.app/live/07428422.m3u8?_t=1798901431967",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/forest-fulham.m3u8",
+      "url": "https://live05.wecile.app/live/07428422.m3u8?_t=1798901378639",
       "kind": "video"
     },
     {
@@ -220,9 +209,10 @@ window.ANAWAR_CONTENT = {
       "league": "Premier League",
       "homeLogo": "https://media.api-sports.io/football/teams/35.png",
       "awayLogo": "https://media.api-sports.io/football/teams/66.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2027-01-02T17:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
