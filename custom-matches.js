@@ -219,21 +219,16 @@ window.ANAWAR_CONTENT = {
       "streams": [
         {
           "label": "Server 1",
-          "url": "https://example.com/bournemouth-villa.m3u8",
+          "url": "https://live05.wecile.app/live/33982309.m3u8?_t=1798909519293",
           "kind": "video"
         },
         {
           "label": "Server 2",
-          "url": "https://backup.example.com/bournemouth-villa.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "Server 3",
-          "url": "https://alt.example.com/bournemouth-villa.m3u8",
+          "url": "https://live05.gdidnxi.app/live/33982309.m3u8?_t=1798909593409",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/bournemouth-villa.m3u8",
+      "url": "https://live05.wecile.app/live/33982309.m3u8?_t=1798909519293",
       "kind": "video"
     },
     {
@@ -315,30 +310,21 @@ window.ANAWAR_CONTENT = {
       "league": "La Liga",
       "homeLogo": "https://media.api-sports.io/football/teams/548.png",
       "awayLogo": "https://media.api-sports.io/football/teams/727.png",
-      "timeZone": "Asia/Yangon",
+      "poster": "",
       "startAt": "2027-01-02T17:30:00.000Z",
       "endAt": "",
+      "timeZone": "Asia/Yangon",
       "statusMode": "auto",
       "homeScore": "",
       "awayScore": "",
       "streams": [
         {
           "label": "Server 1",
-          "url": "https://example.com/sociedad-osasuna.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "Server 2",
-          "url": "https://backup.example.com/sociedad-osasuna.m3u8",
-          "kind": "video"
-        },
-        {
-          "label": "Server 3",
-          "url": "https://alt.example.com/sociedad-osasuna.m3u8",
+          "url": "https://live05.wecile.app/live/88508431.m3u8?_t=1798909443197",
           "kind": "video"
         }
       ],
-      "url": "https://example.com/sociedad-osasuna.m3u8",
+      "url": "https://live05.wecile.app/live/88508431.m3u8?_t=1798909443197",
       "kind": "video"
     },
     {
